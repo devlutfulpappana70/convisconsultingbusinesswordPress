@@ -1,0 +1,70 @@
+/** ===== Pagination ===== **/
+.convis-pagination,
+.woocommerce-pagination
+	flex: 0 0 auto
+	width: 100%
+	display: flex
+	justify-content: flex-start
+	flex-wrap: wrap
+	list-style: none
+	clear: both
+	margin: 0
+	padding: 40px 0 0
+
+	li
+		margin: 0 !important
+
+	.page-numbers
+		display: block
+		height: 50px
+		width: 50px
+		margin: 5px 5px 0
+		padding: 0
+		color: $color-headline
+		+fsw(16px, 600)
+		display: flex
+		align-items: center
+		justify-content: center
+		border: 1px solid $color-border
+		border-radius: 50%
+		transition: 0.3s
+
+		&.current,
+		&:not(.dots):hover
+			color: $color-white
+			background-color: $color-primary
+			border-color: $color-primary
+
+.woocommerce-pagination
+	justify-content: center
+	padding: 10px 0 0
+
+.page-links
+	display: flex
+	align-items: center
+	flex-wrap: wrap
+	line-height: 1
+	clear: both
+
+	.page-links-title
+		color: $color-body
+		font-weight: 700
+		margin-right: 10px
+
+	.post-page-numbers
+		width: 30px
+		height: 30px
+		border: 1px solid $color-border
+		display: flex
+		align-items: center
+		justify-content: center
+		font-size: 14px
+		margin-left: 5px
+		color: $color-body
+		transition: 0.3s
+
+		&:hover,
+		&.current
+			color: $color-white
+			background-color: $color-primary
+			border-color: $color-primary

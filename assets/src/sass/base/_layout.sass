@@ -1,0 +1,79 @@
+/*===== Site Layout =====*/
+.convis-boxed-layout
+	.convis-body-content
+		background-color: rgba(219, 84, 97, 0.1)
+		max-width: $boxed-width
+		margin: 0 auto
+
+.convis-site-border
+	.convis-body-content
+		@include respond-above(md)
+			border: 30px solid $color-primary
+
+.container
+	width: 100%
+	max-width: $container-width
+	margin: auto
+	padding-left: 15px
+	padding-right: 15px
+
+	&.container-elementor
+		max-width: 100%
+		padding: 0
+
+	&.have-sidebar
+		display: flex
+		flex-wrap: wrap
+		justify-content: space-between
+
+		.content-area
+			flex: 0 0 65.892%
+			max-width: 65.892%
+
+			@include respond-below(lg)
+				flex: 0 0 100%
+				max-width: 100%
+
+		.sidebar-area
+			flex: 0 0 calc(100% - 65.892%)
+			max-width: calc(100% - 65.892%)
+			padding-left: 60px
+
+			@include respond-below(xl)
+				padding-left: 35px
+
+			@include respond-below(lg)
+				flex: 0 0 100%
+				max-width: 100%
+				margin-top: 80px
+				padding-left: 0
+
+		.content-area-full
+			flex: 0 0 100%
+			max-width: 100%
+
+		&.left-sidebar
+			flex-direction: row-reverse
+
+			.sidebar-area
+				padding-left: 0
+				padding-right: 65px
+
+		&.no-sidebar
+			.content-area
+				flex: 0 0 100%
+				max-width: 100%
+
+.container-gap
+	padding-top: 130px
+	padding-bottom: 130px
+
+	@include respond-below(lg)
+		padding-top: 100px
+		padding-bottom: 100px
+
+.elementor
+	.elementor-section
+		&.elementor-section-boxed> .elementor-container
+			max-width: $container-width
+			flex-grow: 1

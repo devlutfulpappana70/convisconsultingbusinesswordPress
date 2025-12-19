@@ -1,0 +1,197 @@
+/** ===== Checkout Page ===== **/
+.woocommerce-checkout
+	.woocommerce-form-login
+		border: none !important
+		background-color: $color-light
+		border-radius: 0
+
+		.button
+			width: auto
+			height: 45px
+
+	form.checkout_coupon
+		border: none
+		border-radius: 0
+		background-color: $color-light
+		margin: 0 0 2em
+		padding: 25px 30px
+
+		.form-row
+			margin: 0
+
+		.form-row-first
+			width: 50%
+			padding-right: 30px
+
+			@include respond-below(c480)
+				padding-right: 0
+				width: 100%
+
+		.form-row-last
+			width: 50%
+
+			@include respond-below(c480)
+				width: 100%
+
+		input.input-text
+			height: 55px
+			background-color: $color-white
+			border-color: transparent
+
+			&:focus
+				border-color: $color-primary
+
+		.button
+			height: 55px
+			width: auto
+
+	#customer_details
+		margin: 0 -15px
+		width: inherit
+
+		.col-1,
+		.col-2
+			width: 50%
+			flex: inherit
+			max-width: 100%
+			padding: 0 15px
+
+		@include respond-below(md)
+			margin: 0
+
+			.col-1,
+			.col-2
+				width: 100%
+				padding: 0
+
+		span.woocommerce-input-wrapper
+			width: 100%
+			display: block
+
+		.woocommerce-billing-fields,
+		.woocommerce-additional-fields
+			> h3
+				font-size: 24px
+				margin-bottom: 18px
+				text-transform: capitalize
+
+		.woocommerce-shipping-fields
+			#ship-to-different-address
+				font-size: 24px
+				cursor: pointer
+				transition: 0.3s
+
+				label
+					font-size: inherit
+					font-weight: inherit
+					font-family: inherit
+
+				&:hover
+					color: $color-primary
+
+				#ship-to-different-address-checkbox
+					position: absolute
+					opacity: 0
+
+		.form-row
+			margin-bottom: 20px
+
+			textarea
+				height: 160px
+
+	#add_payment_method #payment,
+	#payment
+		border-radius: 0
+
+	form.woocommerce-checkout
+		padding-top: 30px
+
+		#order_review_heading
+			font-size: 24px
+			font-weight: 700
+			margin-bottom: 18px
+			text-transform: capitalize
+
+		#order_review
+			.product-total
+				border-left: 1px solid $color-border
+
+			.woocommerce-checkout-review-order-table
+				margin-bottom: 50px
+				border-right: none
+				border-top: none
+				border-bottom: none
+
+				th
+					font-weight: 700
+
+				th,
+				td
+					border-left: none
+					padding: 15px
+
+				.cart-subtotal
+					th
+						border-top: none
+
+				td.product-total,
+				.cart-subtotal td,
+				.order-total td
+					+fsw(15px, 600)
+					color: $color-headline
+					padding: 10px 15px
+
+				tfoot
+					th
+						border-top: 0
+
+			#payment
+				background-color: $color-light
+
+				.about_paypal
+					margin-left: 10px
+
+				.wc_payment_methods
+					padding: 20px 30px
+					border-bottom: 1px solid $color-border
+
+				.place-order
+					padding: 20px 30px
+					margin: 0
+
+				#place_order
+					float: none
+					margin-top: 10px
+					height: 55px
+					color: $color-white
+					background-color: $color-primary
+
+					&:hover
+						color: $color-white
+						background-color: $color-secondary
+
+	#payment
+		.woocommerce-notice
+			background-color: $color-white
+
+		input[type=radio]
+			width: 15px
+			height: 15px
+			position: relative
+			top: 2px
+
+		label
+			color: $color-headline
+			display: inline-block
+			margin: 0 0 8px
+			font-weight: 600
+
+		div.payment_box
+			background-color: $color-white
+			color: $color-body
+
+			&::before
+				border-color: $color-white
+				border-right-color: transparent
+				border-left-color: transparent
+				border-top-color: transparent

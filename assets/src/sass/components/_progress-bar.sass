@@ -1,0 +1,90 @@
+/** ===== Progress Bar ===== **/
+.convis-progress-bar
+    position: relative
+    line-height: 1
+    --title-gap: 20px
+    display: flex
+
+    .progress-header
+        display: flex
+        align-items: center
+        justify-content: space-between
+        color: $color-headline
+        +ffsw( $font-secondary, 16px, 700 )
+        line-height: 1.3
+
+    .elementor-counter-number
+        position: relative
+        z-index: 2
+        color: $color-headline
+        +ffsw( $font-secondary, 16px, 700 )
+
+        &::after
+            content: "%"
+
+    .elementor-progress-wrapper
+        width: 100%
+        height: 7px
+        background-color: $color-light
+        position: relative
+        z-index: 1
+        overflow: hidden
+
+        .elementor-progress-bar
+            position: absolute
+            left: 0
+            top: 0
+            bottom: 0
+            background-color: $color-primary
+            width: 0
+            transition: width 2s
+            height: auto
+
+    .circle-progress
+        width: 110px
+        height: 110px
+        background: $color-light
+        border-radius: 50%
+        position: relative
+        z-index: 1
+        transition: 2s
+        --line-width: 10px
+        display: inline-flex
+        align-items: center
+        justify-content: center
+
+        &::before
+            content: ""
+            position: absolute
+            left: 50%
+            top: 50%
+            width: calc( 100% - (var(--line-width) * 2) )
+            height: calc( 100% - (var(--line-width) * 2) )
+            transform: translate(-50%, -50%)
+            border-radius: 50%
+            background-color: $color-white
+            z-index: 1
+
+    &.bar-circle
+        .progress-header
+            display: inline-flex
+
+    &.title-top
+        flex-direction: column
+
+        .progress-header
+            margin-bottom: var(--title-gap)
+
+    &.title-bottom
+        flex-direction: column-reverse
+
+        .progress-header
+            margin-top: var(--title-gap)
+
+    &.text-center
+        align-items: center
+        text-align: center
+
+    &.text-end
+        align-items: flex-end
+        text-align: right

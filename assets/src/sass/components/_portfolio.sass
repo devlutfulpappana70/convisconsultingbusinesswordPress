@@ -1,0 +1,524 @@
+/** ===== Portfolio ===== **/
+.convis-portfolio-items
+    +grid(2, 50px, 30px)
+
+    .portfolio-item
+        position: relative
+        z-index: 1
+        min-width: 0
+        line-height: 1
+        transition: 0.3s
+        --thumb-gap: 35px
+        --thumb-height: 310px
+
+        .portfolio-thumbnail
+            position: relative
+            overflow: hidden
+            max-width: 100%
+            width: 100%
+            height: var(--thumb-height)
+            margin-bottom: var(--thumb-gap)
+
+            &::before
+                content: ""
+                left: 0
+                top: 0
+                position: absolute
+                width: 100%
+                height: 100%
+                z-index: 1
+                background: rgba(25, 25, 25, 0.75)
+                visibility: hidden
+                opacity: 0
+                transition: 0.3s
+
+            img
+                width: 100%
+                height: 100%
+                object-fit: cover
+                object-position: center
+                transition: 0.3s
+                transform: scale(1)
+
+            .hover-icon
+                position: absolute
+                left: 50%
+                top: 40%
+                transform: translate(-50%, -50%)
+                width: 60px
+                height: 60px
+                border-radius: 50%
+                background-color: $color-secondary
+                color: $color-white
+                font-size: 18px
+                z-index: 2
+                display: flex
+                align-items: center
+                justify-content: center
+                transition: 0.3s
+                opacity: 0
+                visibility: hidden
+
+                i
+                    transform: rotate(-45deg)
+
+                &:hover
+                    color: $color-white
+                    background-color: $color-primary
+
+        .portfolio-content
+            position: relative
+            z-index: 1
+            transition: 0.3s
+
+        .categories
+            display: inline-flex
+            flex-wrap: wrap
+            margin-bottom: 8px
+
+            a
+                +fsw(16px, 600)
+                color: $color-body
+                transition: 0.3s
+                margin: 0 10px 10px 0
+
+                @include respond-below(md)
+                    font-size: 15px
+
+                &:hover
+                    color: $color-primary
+
+        .title
+            +fsw(22px, 700)
+            line-height: 1.35
+            margin: 0
+            transition: 0.3s
+
+            a
+                color: inherit
+                transition: none
+
+        .read-more
+            display: inline-flex
+            align-items: center
+            +fsw(16px, 700)
+            color: $color-body
+            margin-top: 20px
+            transition: 0.3s
+
+            @include respond-below(md)
+                font-size: 15px
+
+            .fas
+                +ffw("Font Awesome 5 Pro", 400)
+
+            i
+                margin-left: 10px
+
+            &:hover
+                color: $color-primary
+
+        &:hover
+            .portfolio-thumbnail
+                img
+                    transform: scale(1.1)
+
+                .hover-icon
+                    opacity: 1
+                    visibility: visible
+                    top: 50%
+
+    &.design-one
+        .portfolio-item
+            &:hover
+                .portfolio-thumbnail::before
+                    opacity: 1
+                    visibility: visible
+
+    &.design-two
+        .portfolio-item
+            --thumb-gap: 0px
+            --thumb-height: 400px
+
+            @include respond-below(c480)
+                --thumb-height: 360px
+
+            .portfolio-thumbnail
+                &::before
+                    background: rgba(25, 25, 25, 0.7)
+
+            .portfolio-content
+                position: absolute
+                z-index: 2
+                padding: 0 30px
+                left: 0
+                bottom: 0
+                width: 100%
+                text-align: center
+                bottom: 20px
+                visibility: hidden
+                opacity: 0
+
+            .title,
+            .categories a,
+            .read-more
+                color: $color-white
+
+            &:hover
+                .portfolio-thumbnail::before,
+                .portfolio-content
+                    opacity: 1
+                    visibility: visible
+
+                .portfolio-content
+                    bottom: 45px
+
+    &.design-three
+        .portfolio-item
+            --thumb-gap: 0px
+            --thumb-height: 600px
+
+            @include respond-below(xl)
+                --thumb-height: 480px
+
+            .portfolio-thumbnail
+                &::before
+                    opacity: 1
+                    visibility: visible
+                    background: linear-gradient(180.06deg, rgba(11, 3, 1, 0) 29.86%, #0B0301 99.94%)
+
+            .portfolio-content
+                position: absolute
+                z-index: 2
+                left: 50px
+                right: 50px
+                bottom: 50px
+                padding-left: 40px
+                padding-right: 40px
+                border-left: 4px solid $color-white
+
+                @include respond-below(c1367)
+                    left: 30px
+                    right: 30px
+                    padding-left: 30px
+                    padding-right: 30px
+
+                @include respond-below(c480)
+                    border-width: 3px
+
+            .categories
+                position: absolute
+                left: 50px
+                top: 30px
+                z-index: 2
+                margin: 0
+
+                @include respond-below(c1367)
+                    left: 30px
+
+                a
+                    padding: 12px 20px
+                    color: $color-white
+                    background-color: $color-primary
+                    margin: 0 10px 10px 0
+
+            .title
+                font-size: 26px
+                color: $color-white
+
+                @include respond-below(c1400)
+                    font-size: 24px
+
+                @include respond-below(lg)
+                    font-size: 22px
+
+            .read-more
+                height: auto
+                max-height: 0
+                opacity: 0
+                display: inherit
+                margin-top: 0
+
+            &:hover
+                .portfolio-content
+                    padding-top: 40px
+                    padding-bottom: 40px
+                    border-color: $color-secondary
+                    background-color: $color-white
+
+                    @include respond-below(c1367)
+                        padding-top: 30px
+                        padding-bottom: 30px
+
+                .title
+                    color: $color-headline
+
+                .read-more
+                    color: $color-primary
+
+                .read-more
+                    opacity: 1
+                    max-height: 22px
+                    margin-top: 20px
+
+    &.design-four
+        .portfolio-item
+            --thumb-gap: 0px
+            --thumb-height: 400px
+
+            @include respond-below(lg)
+                --thumb-height: 320px
+
+            .portfolio-content
+                margin: -80px 50px 0 50px
+                background: $color-white
+                box-shadow: 0px 4px 60px rgba(0, 0, 0, 0.07)
+                padding: 40px 50px
+                position: relative
+                z-index: 1
+                overflow: hidden
+
+                @include respond-below(c1367)
+                    padding: 40px
+
+                @include respond-below(c1367)
+                    padding: 40px 30px
+                    margin: -80px 30px 0 30px
+
+                @include respond-below(lg)
+                    margin: -80px 25px 0 25px
+
+            .title
+                font-size: 30px
+
+                @include respond-below(c1367)
+                    font-size: 24px
+
+                @include respond-below(lg)
+                    font-size: 22px
+
+            .read-more
+                margin-top: 25px
+
+            .angle-shape
+                position: absolute
+                bottom: -30px
+                right: -30px
+                transition: all 0.4s
+                z-index: -1
+
+                span
+                    position: absolute
+                    bottom: 0
+                    right: 0
+                    width: 0
+                    height: 0
+
+                    &:nth-child(1)
+                        border-bottom: 80px solid rgba(255, 255, 255, 0.1)
+                        border-left: 90px solid transparent
+
+                    &:nth-child(2)
+                        border-bottom: 125px solid rgba(255, 255, 255, 0.1)
+                        border-left: 140px solid transparent
+
+                    &:nth-child(3)
+                        border-bottom: 170px solid rgba(255, 255, 255, 0.1)
+                        border-left: 190px solid transparent
+
+                    &:nth-child(4)
+                        border-bottom: 210px solid rgba(255, 255, 255, 0.1)
+                        border-left: 245px solid transparent
+
+            &:hover
+                .portfolio-content
+                    background-color: #FF0000
+
+                    .categories a,
+                    .title,
+                    .read-more
+                        color: $color-white
+
+                    .angle-shape
+                        bottom: 0
+                        right: 0
+
+    &.design-five
+        .portfolio-item
+            display: flex
+            overflow: hidden
+            --thumb-gap: 0
+            --thumb-height: 330px
+
+            @include respond-below(md)
+                flex-direction: column
+                align-items: flex-start
+                --thumb-height: 280px
+
+            .portfolio-thumbnail
+                max-width: 300px
+
+                @include respond-below(md)
+                    max-width: 100%
+
+            .portfolio-content
+                padding: 40px
+                background-color: $color-light
+
+                @include respond-below(c480)
+                    padding: 40px 30px
+
+            .categories
+                margin-bottom: 15px
+
+            .title
+                margin-bottom: 30px
+                padding-bottom: 30px
+                border-bottom: 1px solid #e3e3e3
+
+                @include respond-below(c480)
+                    font-size: 20px
+
+            .read-more
+                margin: 0
+
+            .triangle-shape
+                width: 40px
+                height: 40px
+                margin-bottom: 30px
+                background-color: $color-dark
+                clip-path: polygon(0 0, 0% 100%, 100% 100%)
+                transition: 0.3s
+
+            &:hover
+                .read-more
+                    color: $color-primary
+
+    &.design-six
+        .portfolio-item
+            --thumb-gap: 0
+            --thumb-height: 330px
+
+            .categories
+                position: absolute
+                left: 30px
+                top: 30px
+                z-index: 2
+                margin: 0
+
+                a
+                    padding: 10px 15px
+                    color: $color-white
+                    background-color: $color-primary
+                    margin: 0 10px 10px 0
+                    font-size: 15px
+
+            .portfolio-content
+                position: relative
+                z-index: 2
+                padding: 40px
+                background-color: $color-white
+                box-shadow: 0px 10px 60px rgba(0, 0, 0, 0.07)
+                margin: -60px 0 0 30px
+
+                @include respond-below(xl)
+                    padding: 30px
+
+                @include respond-below(c480)
+                    margin: -60px 0 0 25px
+
+            .title
+                @include respond-below(xl)
+                    font-size: 20px
+
+            &:hover
+                .portfolio-content
+                    background-color: $color-primary
+
+                .title,
+                .read-more
+                    color: $color-white
+
+    &.design-seven
+        .portfolio-item
+            --thumb-gap: 0
+            --thumb-height: 520px
+            overflow: hidden
+
+            @include respond-below(c1367)
+                --thumb-height: 420px
+
+            @include respond-below(md)
+                --thumb-height: 380px
+
+            .portfolio-content
+                position: absolute
+                z-index: 2
+                left: 50px
+                bottom: 0
+                opacity: 0
+
+                @include respond-below(xl)
+                    left: 35px
+
+            .portfolio-thumbnail
+                &::before
+                    background: rgba(25, 25, 25, 0.5)
+
+            .title
+                padding: 10px 20px
+                font-size: 24px
+                color: $color-white
+                background-color: $color-primary
+
+                @include respond-below(xl)
+                    font-size: 20px
+
+            .categories
+                margin: 0
+
+                a
+                    margin: 0
+                    background-color: $color-white
+                    color: $color-dark
+                    padding: 10px 22px
+
+                    @include respond-below(xl)
+                        padding: 10px 20px
+                        font-size: 15px
+
+            &:hover
+                .portfolio-content
+                    opacity: 1
+                    visibility: visible
+                    bottom: 40px
+
+                .portfolio-thumbnail::before
+                    opacity: 1
+                    visibility: visible
+
+        .slick-center .portfolio-item
+            .portfolio-content
+                opacity: 1
+                visibility: visible
+                bottom: 40px
+
+            .portfolio-thumbnail::before
+                opacity: 1
+                visibility: visible
+
+.portfolio-archive-content
+    .convis-section-title
+        margin-bottom: 60px
+
+    .convis-portfolio-items
+        grid-template-columns: repeat(3, 1fr)
+
+        @include respond-below( lg )
+            grid-template-columns: repeat(2, 1fr)
+
+        @include respond-below( md )
+            grid-template-columns: repeat(1, 1fr)
+
+        &.design-two
+            grid-gap: 30px

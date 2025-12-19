@@ -1,0 +1,574 @@
+/** ===== Wp Reset ===== **/
+.screen-reader-text
+	border: 0
+	clip: rect(1px, 1px, 1px, 1px)
+	clip-path: inset(50%)
+	height: 1px
+	margin: -1px
+	overflow: hidden
+	padding: 0
+	position: absolute !important
+	width: 1px
+	word-wrap: normal !important
+
+	&:focus
+		background-color: #f1f1f1
+		border-radius: 3px
+		box-shadow: 0 0 2px 2px rgba(0, 0, 0, 0.6)
+		clip: auto !important
+		clip-path: none
+		color: #21759b
+		display: block
+		font-size: 0.875rem
+		font-weight: 700
+		height: auto
+		left: 5px
+		line-height: normal
+		padding: 15px 23px 14px
+		text-decoration: none
+		top: 5px
+		width: auto
+		z-index: 100000
+
+#primary[tabindex="-1"]:focus
+	outline: 0
+
+.infinite-scroll .posts-navigation,
+.infinite-scroll.neverending .site-footer
+	display: none
+
+.infinity-end.neverending .site-footer
+	display: block
+
+.alignleft
+	float: left
+	margin-right: 1.5em
+	margin-bottom: 1.5em
+
+.alignright
+	float: right
+	margin-left: 1.5em
+	margin-bottom: 1.5em
+
+.aligncenter
+	clear: both
+	display: block
+	margin-left: auto
+	margin-right: auto
+	margin-bottom: 1.5em
+
+.size-auto,
+.size-full,
+.size-large,
+.size-medium,
+.size-thumbnail
+	max-width: 100%
+	height: auto
+
+.page-content .wp-smiley,
+.entry-content .wp-smiley,
+.comment-content .wp-smiley
+	border: none
+	margin-bottom: 0
+	margin-top: 0
+	padding: 0
+
+.custom-logo-link
+	display: inline-block
+
+.wp-caption
+	margin-bottom: 1.5em
+	max-width: 100%
+
+.wp-caption img[class*="wp-image-"]
+	display: block
+	margin-left: auto
+	margin-right: auto
+
+.wp-caption-text
+	text-align: center
+	+fsw(15px, 500)
+	margin: 10px 0
+	color: $color-headline
+
+/** ===== Gallery ===== **/
+.gallery-caption
+	display: block
+
+.gallery
+	margin-bottom: 1.5em
+	margin-left: -7px
+	margin-right: -7px
+
+.elementor-image-gallery
+	.gallery
+		margin-bottom: 0
+
+		a
+			display: block
+
+.gallery-item
+	display: inline-block
+	text-align: center
+	vertical-align: top
+	width: 100%
+	margin: 0
+	padding: 7px
+
+	.gallery-columns-2 &
+		max-width: 50%
+
+	.gallery-columns-3 &
+		max-width: 33.33%
+
+	.gallery-columns-4 &
+		max-width: 25%
+
+	.gallery-columns-5 &
+		max-width: 20%
+
+	.gallery-columns-6 &
+		max-width: 16.66%
+
+	.gallery-columns-7 &
+		max-width: 14.28%
+
+	.gallery-columns-8 &
+		max-width: 12.5%
+
+	.gallery-columns-9 &
+		max-width: 11.11%
+
+.gallery-columns-6 .gallery-caption,
+.gallery-columns-7 .gallery-caption,
+.gallery-columns-8 .gallery-caption,
+.gallery-columns-9 .gallery-caption
+	display: none
+
+/** ===== Wp Block Reset ===== **/
+.wp-block-button
+	margin-bottom: 20px
+
+	&__link
+		+fsw(15px, 700)
+		line-height: 1.3
+		border-radius: 30px
+		text-transform: capitalize
+		text-decoration: none
+		padding: 15px 30px
+		transition: 0.3s
+		color: $color-white
+		background-color: $color-primary
+
+		&:hover
+			color: $color-white
+			background-color: $color-secondary
+			border-color: $color-secondary
+
+	.is-style-outline &__link
+		padding: 13px 30px
+
+		&:hover
+			color: $color-white
+			background-color: $color-secondary
+			border-color: $color-secondary
+
+	.is-style-squared &__link
+		border-radius: 0
+
+.wp-block-file__button
+	+fsw(15px, 700)
+	line-height: 1.3
+	border-radius: 30px
+	text-transform: capitalize
+	text-decoration: none
+	padding: 15px 30px
+	transition: 0.3s
+	color: $color-white
+	background-color: $color-primary
+
+	&:hover
+		color: $color-white
+		border-color: $color-secondary
+		background-color: $color-secondary
+
+.wp-block-calendar
+	margin: 20px 0
+
+	table
+		th
+			color: $color-headline
+			background-color: transparent
+			font-weight: 700
+			border-top: 0
+
+		td
+			color: $color-body
+
+			&#today
+				color: $color-white
+				background-color: $color-primary
+
+				a
+					color: $color-white
+
+	table caption,
+	caption
+		+fsw(16px, 600)
+		width: 100%
+		background-color: $color-primary
+		color: $color-white
+		padding: 10px
+		margin: 0
+		text-align: center
+
+	.wp-calendar-nav
+		display: flex
+		justify-content: space-between
+		align-items: center
+		font-size: 15px
+		font-weight: 500
+
+	a
+		text-decoration: none
+
+.blocks-gallery-caption
+	text-align: center
+	width: 100%
+	margin-bottom: 25px
+	font-size: 15px
+	font-weight: 600
+	color: $color-headline
+
+.blocks-gallery-caption,
+.wp-block-embed figcaption,
+.wp-block-image figcaption
+	text-align: center
+	font-size: 15px
+
+.wp-block-cover
+	margin-bottom: 1.5em
+
+	p:not(.has-text-color)
+		color: $color-white
+
+.wp-block-separator
+	margin: 40px 0
+	// 	max-width: 150px
+
+	&:not(.is-style-dots)
+		background-color: $color-dark
+		border: 0
+		height: 2px
+		text-align: left
+		border-color: transparent
+		max-width: 100%
+		max-width: 150px
+		margin-left: auto
+		margin-right: auto
+
+	&.is-style-wide
+		max-width: 280px
+
+	&.alignfull
+		width: 100%
+		max-width: 100%
+
+	&.is-style-dots:before
+		content: "\00b7 \00b7 \00b7 \00b7 \00b7 \00b7 \00b7 \00b7 \00b7 \00b7 \00b7 \00b7 \00b7 \00b7 \00b7"
+		color: $color-dark
+		font-size: 1.6875em
+		letter-spacing: calc(1.5 * 1rem)
+		padding-left: calc(1.5 * 1rem)
+
+blockquote,
+.wp-block-quote
+	position: relative
+	+ffsw($font-secondary, 22px, 600)
+	line-height: 1.45
+	padding: 0 0 0 80px
+	margin: 0 0 30px
+	color: $color-headline
+
+	p
+		margin: 0
+
+	a
+		color: $color-headline
+
+		&:hover
+			color: $color-secondary
+
+	&::before
+		content: "\f10d"
+		+ffsw( "Font Awesome 5 Pro", 45px, 300 )
+		line-height: 1
+		position: absolute
+		left: 0
+		top: 0
+		color: $color-primary
+
+	cite
+		display: block
+		margin-top: 30px
+		+ffsw($font-secondary, 16px, 600)
+		font-style: normal
+		line-height: 1
+		position: relative
+		padding-left: 70px
+
+		&::before
+			content: ""
+			position: absolute
+			left: 0
+			top: 50%
+			transform: translateY(-50%)
+			width: 40px
+			height: 2px
+			background-color: $color-secondary
+
+		br
+			display: none
+
+		em,
+		a
+			font-style: normal
+			color: inherit
+
+.wp-block-quote
+	&.has-text-align-right
+		padding: 0 80px 0 0
+
+		&::before
+			left: auto
+			right: 0
+			transform: rotate(180deg)
+
+		cite
+			padding-left: 0
+			padding-right: 70px
+
+			&::before
+				left: auto
+				right: 0
+
+	&.is-style-large
+		padding: 0 0 0 80px
+
+		cite
+			font-size: 18px
+			text-align: left
+
+	&.is-large p,
+	&.is-style-large p
+		font-style: normal
+		font-size: 24px
+		line-height: 1.6
+
+.wp-block-pullquote
+	margin: 0 0 30px
+	border-top: 3px solid $color-primary
+	border-bottom: 3px solid $color-primary
+	color: $color-headline
+	padding: 0
+
+	blockquote
+		margin: 0
+		border: none
+		padding: 105px 0 35px
+
+		&::before
+			left: 50%
+			top: 30px
+			transform: translateX(-50%)
+		cite
+			padding-left: 0
+			padding-top: 20px
+			margin-top: 20px
+
+			&::before
+				left: 50%
+				top: 0
+				transform: translateX(-50%)
+
+	p,
+	&.is-style-solid-color blockquote p
+		font-size: 20px
+
+	&.is-style-solid-color blockquote
+		width: 100%
+		text-align: center
+
+.wp-caption-text,
+.sticky,
+.gallery-caption,
+.bypostauthor,
+.screen-reader-text
+	visibility: visible
+
+#wp-admin-bar-elementor_edit_page .elementor-edit-link-title
+	display: initial
+
+.editor-styles-wrapper .has-large-font-size,
+.has-large-font-size
+	font-size: 18px
+
+.wp-block-media-text
+	margin-bottom: 30px
+
+#wp-calendar caption
+	caption-side: top
+
+.wp-block-tag-cloud
+	display: flex
+	flex-wrap: wrap
+	margin-bottom: 20px
+
+	a
+		font-size: 14px !important
+		font-weight: 600
+		text-transform: capitalize
+		line-height: 1
+		padding: 14px 20px
+		margin: 10px 0 0 10px
+		transition: 0.3s
+		color: $color-headline
+		border: 1px solid $color-border
+		background-color: transparent
+
+		&:hover
+			background-color: $color-primary
+			border-color: $color-primary
+			color: $color-white
+
+.entry-content .wp-block-search,
+.wp-block-categories-dropdown
+	margin-bottom: 20px
+
+.has-background
+	color: #fff
+	padding: 15px
+
+.wp-block-table.is-style-stripes tbody tr:nth-child(odd)
+	background-color: $color-light
+
+.wp-block-archives,
+.wp-block-categories,
+.wp-block-page-list
+	a
+		color: $color-headline
+		font-weight: 600
+
+		&:hover
+			color: $color-primary
+
+.wp-block-archives-list
+	li:not(:last-child)
+		margin-bottom: 15px
+
+.wp-block-latest-comments
+
+	time
+		font-size: 14px
+		margin: 10px 0
+
+	.wp-block-latest-comments__comment-author,
+	.wp-block-latest-comments__comment-link
+		color: $color-headline
+		font-weight: 600
+
+		&:hover
+			color: $color-primary
+
+.wp-block-latest-posts
+	.wp-block-latest-posts__post-title
+		+ffsw( $font-secondary, 16px, 600 )
+		line-height: 1.3
+		color: $color-headline
+
+		&:hover
+			color: $color-primary
+
+	time
+		line-height: 1
+		margin-top: 8px
+
+	li:not(:last-child)
+		margin-bottom: 20px
+
+.wp-block-rss
+	.wp-block-rss__item-title a
+		+ffsw( $font-secondary, 16px, 600 )
+		line-height: 1.3
+		color: $color-headline
+
+		&:hover
+			color: $color-primary
+
+.wp-block-post-template
+	li
+		&:not(:last-child)
+			margin-bottom: 20px
+
+		.wp-block-post-title
+			font-size: 28px
+			margin: 0 0 15px
+
+.wp-block-query-pagination
+	margin: 35px 0
+
+	.wp-block-query-pagination-numbers
+		display: flex
+
+		.page-numbers
+			display: block
+			height: 50px
+			width: 50px
+			margin: 5px 5px 0
+			padding: 0
+			color: $color-headline
+			+fsw(14px, 600)
+			display: flex
+			align-items: center
+			justify-content: center
+			border: 1px solid $color-border
+			border-radius: 50%
+			transition: 0.3s
+
+			&.current,
+			&:not(.dots):hover
+				color: $color-white
+				background-color: $color-primary
+				border-color: $color-primary
+
+	.wp-block-query-pagination-next
+		color: $color-headline
+		font-weight: 600
+
+.wp-block-comments-title
+	font-size: 32px
+
+.wp-block-comment-author-name a
+	color: $color-headline
+	font-weight: 600
+	font-size: 20px
+
+.wp-block-comment-date time
+	font-size: 14px
+
+.wp-block-comment-content
+	margin-top: 15px
+
+.wp-block-comment-reply-link a
+	font-size: 15px
+	font-weight: 500
+
+.wp-block-post-comments-form .comment-form
+	margin-top: 15px
+
+.wp-block-group
+	margin-bottom: 20px
+	padding: 20px
+
+	p:last-child
+		margin: 0

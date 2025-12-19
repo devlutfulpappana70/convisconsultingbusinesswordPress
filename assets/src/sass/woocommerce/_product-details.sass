@@ -1,0 +1,582 @@
+/** ===== Product Details ===== **/
+.woocommerce.single-product
+	div.product
+		.woocommerce-summary-wrap
+			display: flex
+			position: relative
+			align-items: center
+
+			@include respond-below(lg)
+				flex-direction: column
+
+			span.onsale
+				left: 20px !important
+				right: auto !important
+
+		.woocommerce-product-gallery
+			width: 50% !important
+			flex: 0 0 50%
+			margin: 0
+			padding-right: 15px
+
+			@include respond-below(xl)
+				width: 50% !important
+				flex: 0 0 50%
+
+			@include respond-below(lg)
+				width: 100% !important
+				flex: 0 0 auto
+				padding-right: 0
+
+			.woocommerce-product-gallery__wrapper
+				border-radius: 3px
+				overflow: hidden
+				width: 100%
+
+			.woocommerce-product-gallery__image a
+				position: relative
+				display: block
+				pointer-events: none
+
+			.flex-control-thumbs
+				margin-top: 30px
+				display: grid
+				grid-template-columns: repeat(4, 1fr)
+				grid-gap: 15px
+
+				li
+					float: none
+					width: 100%
+
+				img
+					transition: 0.3s
+					opacity: 1
+					border: 2.5px solid transparent
+
+					&.flex-active
+						border-color: $color-primary
+
+		.entry-summary
+			width: 50% !important
+			flex: 0 0 50%
+			float: none
+			padding-left: 50px
+			margin: 0
+
+			@include respond-below(lg)
+				width: 100% !important
+				flex: 0 0 auto
+				padding-left: 0
+				padding-top: 60px
+
+			.price
+				width: auto
+				flex: 0 0 auto
+				+fsw(26px, 700)
+				color: $color-headline
+				line-height: 1
+				margin: 0
+				display: flex
+				align-items: center
+				margin: 0 0 20px
+
+				del,
+                del>span
+					color: $color-body !important
+					margin-right: 5px
+					text-decoration: line-through
+					opacity: 1
+
+			.woocommerce-product-rating
+				margin: 0 0 25px
+				display: flex
+				line-height: 1
+
+				a.woocommerce-review-link
+					color: $color-headline
+					line-height: 1
+					margin-left: 10px
+					+fsw(15px, 600)
+
+				.star-rating
+					font-size: 16px
+					line-height: 1
+					margin: 0
+					color: #FF9900
+					top: -1px
+
+					&::before
+						color: #FF9900
+
+			.woocommerce-product-details__short-description
+				p:last-child
+					margin: 0
+
+			p.stock
+				+fsw(16px, 600)
+				margin: 20px 0 0
+
+				&.in-stock
+					color: $color-headline
+
+				&.available-on-backorder
+					color: $color-secondary
+
+			.product_meta
+				padding: 40px 0 0
+				margin: 40px 0 0
+				border-top: 1px solid $color-border
+
+				.sku_wrapper,
+				.posted_in,
+				.tagged_as
+					display: block
+					+fsw(18px, 600)
+					text-transform: capitalize
+					color: $color-headline
+					margin-bottom: 10px
+					line-height: 1.4
+
+					span,
+					a
+						color: $color-body
+						margin-left: 7px
+						text-transform: capitalize
+						+fsw(16px, 500)
+
+					a:hover
+						color: $color-primary
+
+			form.cart
+				padding: 40px 0 0
+				margin: 40px 0 0
+				border-top: 1px solid $color-border
+
+				label
+					font-size: 15px
+					letter-spacing: 0.03em
+					margin-bottom: 0
+					margin-right: 8px
+					color: $color-headline
+					font-weight: 500
+					text-transform: capitalize
+
+					a
+						color: inherit
+
+						&:hover
+							color: $color-primary
+
+				.reset_variations
+					display: none !important
+
+				.woocommerce-grouped-product-list
+					border: none
+					margin-bottom: 28px
+
+					td
+						vertical-align: middle
+
+					.woocommerce-Price-amount
+						font-weight: 600
+						color: $color-primary
+
+					del
+						.woocommerce-Price-amount
+							color: inherit
+							opacity: 0.5
+							text-decoration: line-through
+
+					ins
+						background: transparent
+
+				.variations
+					margin-bottom: 10px
+
+					td
+						padding: 0 0 20px 0
+						vertical-align: middle
+
+				.button-variable-wrapper
+					.button-variable-item
+						background-color: $color-light
+						border: none
+						line-height: 40px
+						color: $color-headline
+						text-transform: capitalize
+						border-radius: 0
+						box-shadow: none
+						transition: 0.3s
+						margin: 0 5px 5px 0
+						width: 40px
+						height: 40px
+
+						span
+							font-size: 14px
+
+						&.selected,
+						&:hover
+							background-color: $color-primary
+							color: $color-white
+
+				.color-variable-wrapper
+					.color-variable-item
+						padding: 0
+						border: none
+						margin: 0 5px 5px 0
+						opacity: 0.5
+						box-shadow: none
+
+						span
+							border: 2px solid rgba(#000, 0.2)
+
+						&.selected
+							opacity: 1
+
+				.woocommerce-variation-add-to-cart
+					display: flex
+					align-items: center
+
+				button
+					height: 55px
+					color: $color-white
+					background-color: $color-primary
+					width: auto
+					padding: 0 35px
+
+					@include respond-below(md)
+						height: 45px
+						padding: 0 25px
+						font-size: 14px
+
+					&:hover
+						color: $color-white
+						background-color: $color-secondary
+
+				&:not(.grouped_form)
+					display: flex
+					flex-wrap: wrap
+					align-items: center
+
+		.quantity
+			margin: 0 20px 0 0 !important
+
+			.qty
+				border-radius: 0
+				font-size: 15px !important
+				font-weight: 600
+				color: $color-headline
+				font-weight: 500
+				height: 55px !important
+				width: 80px
+				padding: 0 3px !important
+				border-radius: 0
+
+				@include respond-below(md)
+					height: 45px !important
+
+				&:focus
+					border-color: $color-headline
+
+		.woocommerce-tabs
+			padding-top: 80px
+
+			ul.wc-tabs
+				margin: 0
+				padding: 0
+				display: flex
+				flex-wrap: wrap
+				overflow: visible
+				justify-content: center
+				margin-bottom: 40px
+
+				&:before,
+				&:after
+					display: none !important
+
+				li
+					margin: 0 7.5px 15px 7.5px
+					padding: 0
+					border: none
+
+					a
+						+fsw(16px, 700)
+						line-height: 1.35
+						text-transform: capitalize
+						border: none
+						border-radius: 0
+						padding: 15px 35px
+						color: $color-headline
+						background-color: $color-white
+						border: 1px solid $color-border
+
+						@include respond-below(xl)
+							padding: 18px 30px
+
+						@include respond-below(lg)
+							font-size: 15px
+
+						@include respond-below(md)
+							padding: 16px 25px
+
+						@include respond-below(c480)
+							font-size: 14px
+							padding: 14px 20px
+
+						&:hover
+							color: $color-white
+							background-color: $color-primary
+							border-color: $color-primary
+
+					&.active
+						a
+							color: $color-white
+							background-color: $color-primary
+							border-color: $color-primary
+
+					&:before,
+					&:after
+						display: none !important
+
+		.woocommerce-Tabs-panel
+			margin-bottom: 0
+
+			>h2
+				display: none
+
+			p:last-child
+				margin-bottom: 0
+
+			.shop_attributes
+				border: 1px solid $color-border
+
+				th,
+				td
+					font-family: inherit
+					font-weight: normal
+					font-style: normal
+					padding: 10px 20px
+					color: $color-headline
+					background-color: transparent
+					vertical-align: middle
+					border-color: $color-border
+
+				th
+					background-color: $color-light
+					width: 200px
+					font-weight: 600
+
+					@include respond-below(c480)
+						width: auto
+
+		.woocommerce-Tabs-panel--reviews
+			.woocommerce-Reviews-title
+				font-size: 24px !important
+				margin-bottom: 30px
+
+			.woocommerce-noreviews
+				margin-bottom: 15px !important
+
+		.comment-reply-title,
+		.nice-select
+			display: none
+
+		#review_form
+			#respond
+				box-shadow: none
+
+				.comment-form
+					display: flex
+					flex-wrap: wrap
+					padding: 50px
+					background-color: $color-white
+					box-shadow: 0px 10px 60px rgba(84, 83, 83, 0.07)
+
+					.comment-notes
+						display: none
+
+					p
+						margin: 0 0 20px
+
+					.comment-form-rating,
+					.comment-form-comment,
+					.comment-form-cookies-consent,
+					.form-submit
+						flex: 0 0 100%
+
+					.comment-form-author,
+					.comment-form-email
+						flex: 0 0 50%
+
+						@include respond-below(c480)
+							flex: 0 0 100%
+
+					.comment-form-author
+						padding-right: 10px
+
+						@include respond-below(c480)
+							padding-right: 0
+
+					.comment-form-email
+						padding-left: 10px
+
+						@include respond-below(c480)
+							padding-left: 0
+
+					label
+						margin-bottom: 15px
+						display: block
+						line-height: 1
+						color: $color-headline
+
+						@include respond-below(md)
+							font-size: 14px
+
+					.stars
+						margin-bottom: 10px
+
+						a
+							color: #FF9900
+
+					#comment
+						padding: 20px 30px
+						height: 140px
+
+					.comment-form-cookies-consent
+						display: flex
+						align-items: flex-start
+
+						label
+							margin: 0 0 0 10px
+							line-height: 1.4
+							display: inline-block
+
+							@include respond-below(md)
+								font-size: 14px
+
+						input[type="checkbox"]
+							top: 5px
+							position: relative
+							height: auto
+
+					.form-submit
+						margin: 10px 0 0
+
+					input.submit
+						height: auto
+						padding: 15px 35px
+
+					.comment-form-rating
+						display: flex
+						align-items: center
+						margin: 0 0 30px
+
+						label,
+						.stars
+							margin: 0
+							line-height: 1
+
+						.stars
+							margin-left: 20px
+							font-size: 16px
+
+		#reviews #comments ol.commentlist
+			padding: 0
+			margin: 0 0 50px
+			border-bottom: 1px solid $color-border
+
+			li.review
+				position: relative
+				margin: 0 0 50px
+
+				.star-rating
+					position: absolute
+					right: 10px
+					top: 0
+					font-size: 15px
+					color: #FF9900
+
+					&::before
+						color: #FF9900
+
+					.count-rating
+						display: none
+
+					@include respond-below(md)
+						font-size: 14px
+
+					@include respond-below(c480)
+						position: relative
+						display: block
+						right: auto
+						float: none
+						margin-bottom: 15px
+
+				.comment_container
+					position: relative
+					display: flex
+					align-items: center
+
+				img.avatar
+					position: relative
+					padding: 0
+					width: 70px
+					height: 70px
+					border-radius: 50%
+					margin-right: 30px
+					border: none
+
+					@include respond-below(c480)
+						width: 60px
+						height: 60px
+						margin-right: 15px
+
+				.comment-text
+					border: none
+					margin: 0
+					padding: 0
+					line-height: 1
+
+				.meta
+					margin: 0 0 10px
+					color: $color-body
+					display: flex
+					align-items: center
+
+					.woocommerce-review__dash
+						margin: 3px 10px 0
+
+					time
+						display: inline-block
+						margin: 3px 0 0
+
+					.woocommerce-review__author
+						font-size: 18px
+						color: $color-headline
+
+				.description
+					p
+						font-size: 16px
+						line-height: 1.75
+						margin: 0
+
+			ul.children
+				margin: 35px 0 0 50px
+
+				@include respond-below(c480)
+					margin: 35px 0 0 30px
+
+	section.related
+		padding-top: 125px
+		margin-bottom: -70px
+
+		@include respond-below(lg)
+			padding-top: 100px
+
+		h2
+			font-size: 36px
+			margin-bottom: 60px
+			text-align: center
+
+			@include respond-below(lg)
+				font-size: 28px

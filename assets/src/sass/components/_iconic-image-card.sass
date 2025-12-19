@@ -1,0 +1,214 @@
+/** ===== Iconic IMage Card ===== **/
+.convis-iconic-image-card
+	position: relative
+	z-index: 1
+	line-height: 1
+	--icon-space: 25px
+	--image-width: 100%
+	--image-height: 250px
+
+	.image
+		position: relative
+		z-index: 1
+
+		&::before
+			content: ""
+			position: absolute
+			left: 0
+			top: 0
+			width: 100%
+			height: 100%
+			z-index: 1
+			background-color: $color-primary
+			opacity: 0
+			visibility: hidden
+
+		img
+			width: var(--image-width)
+			height: var(--image-height)
+			object-fit: cover
+			object-position: center
+
+		.arrow-icon
+			position: absolute
+			z-index: 2
+
+			i
+				transform: rotate(-45deg)
+
+	&,
+	.image img,
+	.image::before,
+	.content,
+	.content::before,
+	.title,
+	.subtitle,
+	.description,
+	.icon
+		transition: 0.3s
+
+	.description
+		font-size: 16px
+		line-height: 1.85
+		margin: 15px 0 0
+
+	.title
+		margin: 0
+		line-height: 1.2
+
+		a
+			color: inherit
+			transition: none
+
+			&:hover
+				color: inherit
+
+	.subtitle
+		+fsw(16px, 400)
+		margin-bottom: 10px
+
+	.icon
+		line-height: 0.5
+		color: $color-primary
+
+	&:hover
+		.image
+			&::before
+				opacity: 0.75
+				visibility: visible
+
+			.arrow-icon
+				opacity: 1
+				visibility: visible
+				margin-top: 0
+
+	&.design-one
+		padding: 10px
+		background-color: $color-white
+		box-shadow: 0px 4px 60px rgba(0, 0, 0, 0.07)
+		--image-height: 205px
+
+		.image
+			.arrow-icon
+				position: absolute
+				left: 50%
+				top: 50%
+				font-size: 70px
+				transform: translate(-50%, -50%)
+				margin-top: -30px
+				opacity: 0
+				visibility: visible
+				color: $color-white
+
+				@include respond-below(xl)
+					font-size: 55px
+
+		.content
+			padding: 30px 45px
+			position: relative
+			z-index: 1
+
+			@include respond-below(xl)
+				padding: 30px 30px
+
+			&::before
+				content: ""
+				position: absolute
+				left: 0
+				top: 0
+				width: 145px
+				height: 115px
+				background-color: $color-light
+				z-index: -1
+				clip-path: polygon(0 0, 0% 100%, 100% 0)
+
+		.title
+			font-size: 24px
+
+			@include respond-below(xl)
+				font-size: 22px
+
+		.icon
+			font-size: 50px
+			margin-bottom: var(--icon-space)
+
+			img
+				width: 50px
+
+		&:hover
+			.arrow-icon
+				opacity: 1
+				visibility: visible
+				margin: 0
+
+	&.design-two
+		display: flex
+		flex-direction: column-reverse
+
+		.image
+			margin: 0 30px -155px
+
+			@include respond-below(xl)
+				margin: 0 20px -155px
+
+			&::before
+				opacity: 0
+
+			.arrow-icon
+				position: absolute
+				right: 20px
+				bottom: 0
+				width: 50px
+				height: 50px
+				background-color: $color-white
+				+flex-center
+				border-radius: 50%
+				font-size: 18px
+				transform: translateY(50%)
+
+				i
+					font-weight: 400
+
+		.content
+			padding: 190px 50px 35px
+			display: flex
+			align-items: center
+			background-color: $color-white
+			box-shadow: 0px 4px 60px rgba(0, 0, 0, 0.07)
+
+			@include respond-below(xl)
+				padding: 190px 35px 35px
+
+			@include respond-below(c480)
+				padding: 190px 30px 35px
+
+		.icon
+			font-size: 45px
+			margin-right: var(--icon-space)
+
+			@include respond-between(lg, xl)
+				font-size: 40px
+
+			@include respond-below(md)
+				font-size: 40px
+
+			img
+				width: 45px
+
+		.title
+			font-size: 20px
+
+			@include respond-between(lg, xl)
+				font-size: 18px
+
+			@include respond-below(md)
+				font-size: 18px
+
+		&:hover
+			.content
+				background-color: $color-primary
+
+			.icon,
+			.title,
+			.subtitle
+				color: $color-white

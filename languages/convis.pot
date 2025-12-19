@@ -1,0 +1,557 @@
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: Convis\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2023-10-12 06:31+0000\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: \n"
+"Language: \n"
+"Plural-Forms: nplurals=INTEGER; plural=EXPRESSION;\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"X-Generator: Loco https://localise.biz/\n"
+"X-Loco-Version: 2.6.6; wp-6.3.1\n"
+"X-Domain: convis"
+
+#: includes/admin/templates/server-status.php:113
+msgid " - We recommend a minimum PHP version of "
+msgstr ""
+
+#: includes/admin/templates/server-status.php:212
+msgid " - We recommend minimum value: 128 MB."
+msgstr ""
+
+#: includes/admin/templates/server-status.php:142
+#: includes/admin/templates/server-status.php:164
+#: includes/admin/templates/server-status.php:186
+msgid " - We recommend setting max execution time to at least "
+msgstr ""
+
+#: includes/admin/templates/server-status.php:47
+msgid " - We recommend setting memory to be at least 128MB"
+msgstr ""
+
+#: includes/admin/templates/server-status.php:67
+msgid " How to disable WP_DEBUG mode."
+msgstr ""
+
+#: includes/admin/templates/welcome.php:44
+#, php-format
+msgid ""
+"%s is already installed and ready to use! Let's build something impressive."
+msgstr ""
+
+#: includes/classes/class-breadcrumb.php:56
+#: includes/classes/class-breadcrumb.php:61
+#: includes/classes/class-breadcrumb.php:66
+#: includes/classes/class-breadcrumb.php:146
+msgid "&#39;"
+msgstr ""
+
+#: includes/admin/class-admin-panel.php:102
+#, php-format
+msgid "A theme is developed by <a href=\"%s\" target=\"_blank\">WebTend</a>"
+msgstr ""
+
+#: includes/classes/class-setup.php:143 includes/classes/class-setup.php:155
+msgid "Add widgets here."
+msgstr ""
+
+#: includes/classes/class-breadcrumb.php:64
+msgid "Archive by &#39;"
+msgstr ""
+
+#: includes/classes/class-breadcrumb.php:54
+msgid "Archive by category &#39;"
+msgstr ""
+
+#: includes/classes/class-breadcrumb.php:82
+msgid "Articles by "
+msgstr ""
+
+#: includes/admin/templates/server-status.php:93
+msgid "Author"
+msgstr ""
+
+#: includes/admin/templates/welcome.php:54
+#, php-format
+msgid ""
+"Check <a href=\"%s\">Server status</a> to avoid errors with your WordPress."
+msgstr ""
+
+#: includes/classes/class-post-helper.php:63
+#: includes/classes/class-post-helper.php:91
+msgid "Comments "
+msgstr ""
+
+#: comments.php:33
+msgid "Comments (%)"
+msgstr ""
+
+#: comments.php:31
+msgid "Comments (0)"
+msgstr ""
+
+#: comments.php:32
+msgid "Comments (1)"
+msgstr ""
+
+#: comments.php:53
+msgid "Comments are closed."
+msgstr ""
+
+#. Name of the theme
+#: template-parts/preloader.php:10 template-parts/header/header-default.php:12
+#: template-parts/header/header-default.php:16
+msgid "Convis"
+msgstr ""
+
+#: includes/classes/class-helper.php:305
+msgid "Convis Body Color"
+msgstr ""
+
+#: includes/classes/class-helper.php:323
+msgid "Convis Border Color"
+msgstr ""
+
+#: includes/classes/class-helper.php:341
+msgid "Convis Dark Neutral"
+msgstr ""
+
+#: includes/classes/class-helper.php:317
+msgid "Convis Footer Color"
+msgstr ""
+
+#: includes/classes/class-helper.php:311
+msgid "Convis Headline Color"
+msgstr ""
+
+#: includes/classes/class-helper.php:329
+msgid "Convis Light Neutral"
+msgstr ""
+
+#: includes/classes/class-helper.php:293
+msgid "Convis Primary Color"
+msgstr ""
+
+#: includes/classes/class-helper.php:299
+msgid "Convis Secondary Color"
+msgstr ""
+
+#: includes/library/required-plugin.php:22
+msgid "Convis Toolkit"
+msgstr ""
+
+#: includes/classes/class-helper.php:335
+msgid "Convis White Neutral"
+msgstr ""
+
+#: template-parts/footer/footer-default.php:14
+msgid "Copyright © 2023. All rights reserved."
+msgstr ""
+
+#: includes/admin/templates/server-status.php:71
+msgid "Disabled."
+msgstr ""
+
+#: includes/admin/templates/help-center.php:22
+#: includes/admin/templates/help-center.php:24
+#: includes/admin/templates/help-center.php:28
+msgid "Documentation"
+msgstr ""
+
+#: includes/library/required-plugin.php:16
+msgid "Elementor Website Builder"
+msgstr ""
+
+#: comments.php:71
+msgid "Email *"
+msgstr ""
+
+#: includes/admin/templates/server-status.php:233
+msgid "Enabled"
+msgstr ""
+
+#: includes/admin/templates/server-status.php:64
+msgid "Enabled."
+msgstr ""
+
+#: includes/classes/class-breadcrumb.php:149
+msgid "Error 404"
+msgstr ""
+
+#: includes/classes/class-setup.php:153
+msgid "Footer Widgets"
+msgstr ""
+
+#: comments.php:70
+msgid "Full Name *"
+msgstr ""
+
+#: template-parts/header/header-default.php:22
+msgid "Get a Quote"
+msgstr ""
+
+#: template-parts/contents/content-none.php:18
+msgid "Get started here"
+msgstr ""
+
+#: includes/admin/templates/help-center.php:30
+msgid "Get Support"
+msgstr ""
+
+#: 404.php:16
+msgid "Go to Home"
+msgstr ""
+
+#: includes/admin/class-admin-panel.php:61
+#: includes/admin/class-admin-panel.php:62
+msgid "Help Center"
+msgstr ""
+
+#: includes/classes/class-breadcrumb.php:30
+msgid "Home"
+msgstr ""
+
+#: includes/admin/templates/server-status.php:24
+msgid "Home URL"
+msgstr ""
+
+#: includes/admin/templates/server-status.php:52
+msgid "How to change memory settings."
+msgstr ""
+
+#. Author URI of the theme
+msgid "https://themeforest.net/user/webtend"
+msgstr ""
+
+#. URI of the theme
+msgid "https://webtend.site/wp/convis"
+msgstr ""
+
+#: includes/admin/templates/server-status.php:129
+msgid "If you want to change this setting please read this guide"
+msgstr ""
+
+#: includes/admin/templates/welcome.php:68
+msgid "Import demo content"
+msgstr ""
+
+#: includes/admin/templates/welcome.php:62
+msgid "Install Required and recommended plugins."
+msgstr ""
+
+#: includes/classes/class-assets.php:76
+msgctxt "Inter"
+msgid "on"
+msgstr ""
+
+#: template-parts/contents/content-none.php:28
+msgid ""
+"It seems we can&rsquo;t find what you&rsquo;re looking for. Perhaps "
+"searching can help."
+msgstr ""
+
+#: includes/admin/templates/welcome.php:47
+msgid "Just complete the steps below:"
+msgstr ""
+
+#: searchform.php:12
+msgctxt "label"
+msgid "Enter your keyword"
+msgstr ""
+
+#: includes/admin/templates/server-status.php:36
+msgid "Language"
+msgstr ""
+
+#: template-parts/page-title.php:97
+msgid "Latest News"
+msgstr ""
+
+#: comments.php:68
+msgid "Leave a Comment"
+msgstr ""
+
+#: template-parts/preloader.php:11
+msgid "Loading"
+msgstr ""
+
+#: maintenance.php:21
+msgid "Maintenance Mode"
+msgstr ""
+
+#: includes/classes/class-assets.php:47
+msgctxt "Manrope"
+msgid "on"
+msgstr ""
+
+#: includes/admin/templates/server-status.php:135
+msgid "Max Execution Time"
+msgstr ""
+
+#: includes/admin/templates/server-status.php:205
+msgid "Max upload size"
+msgstr ""
+
+#: includes/admin/templates/server-status.php:40
+msgid "Memory Limit"
+msgstr ""
+
+#: includes/library/required-plugin.php:29
+msgid "MetForm"
+msgstr ""
+
+#: includes/classes/class-setup.php:172
+msgid "Mobile Menu"
+msgstr ""
+
+#: includes/admin/templates/server-status.php:201
+msgid "MySql Version"
+msgstr ""
+
+#: template-parts/page-title.php:47
+msgid "News Details"
+msgstr ""
+
+#: template-parts/contents/content-none.php:12
+msgid "Nothing Found"
+msgstr ""
+
+#: includes/library/required-plugin.php:39
+msgid "One Click Demo Import"
+msgstr ""
+
+#: 404.php:14
+msgid "Oops! Nothing Was Found"
+msgstr ""
+
+#: template-parts/page-title.php:105
+msgid "Our Portfolio"
+msgstr ""
+
+#: includes/classes/class-breadcrumb.php:157
+msgid "Page"
+msgstr ""
+
+#: template-parts/contents/content-page.php:16
+#: template-parts/contents/content-single.php:27
+msgid "Pages:"
+msgstr ""
+
+#: includes/admin/templates/server-status.php:88
+msgid "Parent Theme Version"
+msgstr ""
+
+#: includes/admin/templates/welcome.php:38
+msgid "Parent Theme Version - "
+msgstr ""
+
+#: includes/admin/templates/server-status.php:157
+msgid "PHP Max Input Time"
+msgstr ""
+
+#: includes/admin/templates/server-status.php:179
+msgid "PHP Max Input Vars"
+msgstr ""
+
+#: includes/admin/templates/server-status.php:106
+msgid "PHP Version"
+msgstr ""
+
+#: searchform.php:10
+msgctxt "placeholder"
+msgid "Search.."
+msgstr ""
+
+#: comments.php:76
+msgid "Post Comment"
+msgstr ""
+
+#: includes/admin/templates/server-status.php:123
+msgid "Post Max Size"
+msgstr ""
+
+#: includes/classes/class-breadcrumb.php:59
+msgid "Posts tagged &#39;"
+msgstr ""
+
+#: includes/classes/class-setup.php:171
+msgid "Primary Menu"
+msgstr ""
+
+#: includes/classes/class-setup.php:141
+msgid "Primary Sidebar"
+msgstr ""
+
+#: template-parts/page-title.php:64
+msgid "Project Details"
+msgstr ""
+
+#: includes/classes/class-post-helper.php:128
+#: includes/classes/class-post-helper.php:148
+#: template-parts/contents/content.php:19
+msgid "Read More"
+msgstr ""
+
+#: template-parts/contents/content-none.php:16
+msgid "Ready to publish your first post?."
+msgstr ""
+
+#: includes/classes/class-assets.php:53
+msgctxt "Red Hat Display"
+msgid "on"
+msgstr ""
+
+#: includes/classes/class-comment-walker.php:77
+msgid "Reply"
+msgstr ""
+
+#: includes/library/required-plugin.php:57
+#: includes/library/required-plugin.php:58
+msgid "Required Plugins"
+msgstr ""
+
+#: includes/classes/class-breadcrumb.php:146
+msgid "Search results for &#39;"
+msgstr ""
+
+#: template-parts/page-title.php:99
+msgid "Search Results for: "
+msgstr ""
+
+#: includes/admin/templates/server-status.php:103
+msgid "Server Setting"
+msgstr ""
+
+#: includes/admin/class-admin-panel.php:53
+#: includes/admin/class-admin-panel.php:54
+msgid "Server Status"
+msgstr ""
+
+#: includes/admin/templates/server-status.php:226
+msgid "SimpleXML"
+msgstr ""
+
+#: includes/admin/templates/server-status.php:28
+msgid "Site Url"
+msgstr ""
+
+#: 404.php:15
+msgid ""
+"Sorry! page did not found. The page you are looking for does not exist or "
+"has been moved"
+msgstr ""
+
+#: template-parts/contents/content-none.php:23
+msgid ""
+"Sorry, but nothing matched your search terms. Please try again with some "
+"different keywords."
+msgstr ""
+
+#: includes/admin/templates/welcome.php:51
+msgid "Step 1"
+msgstr ""
+
+#: includes/admin/templates/welcome.php:60
+#: includes/admin/templates/welcome.php:66
+msgid "Step 2"
+msgstr ""
+
+#: includes/admin/class-admin-panel.php:99
+msgid "Thanks For Purchasing"
+msgstr ""
+
+#: maintenance.php:13
+msgid "The site is currently down for maintenance"
+msgstr ""
+
+#: includes/admin/templates/server-status.php:76
+msgid "Theme Config"
+msgstr ""
+
+#: includes/admin/templates/server-status.php:79
+msgid "Theme Name"
+msgstr ""
+
+#: includes/admin/templates/server-status.php:230
+msgid ""
+"To ensure successful installation of demo content The SimpleXML extension "
+"should be installed on your web server. Please contact your hosting provider "
+"to install and activate SimpleXML extension."
+msgstr ""
+
+#: includes/admin/templates/server-status.php:148
+#: includes/admin/templates/server-status.php:170
+#: includes/admin/templates/server-status.php:192
+#: includes/admin/templates/server-status.php:217
+msgid "To see how you can change this please read this guide"
+msgstr ""
+
+#: includes/admin/templates/server-status.php:32
+#: includes/admin/templates/server-status.php:83
+msgid "Version"
+msgstr ""
+
+#: includes/admin/templates/welcome.php:33
+msgid "Version - "
+msgstr ""
+
+#: template-parts/contents/content.php:53
+msgid "View Product"
+msgstr ""
+
+#: maintenance.php:14
+msgid "We apologize for any inconvenience caused"
+msgstr ""
+
+#: comments.php:72
+msgid "Website"
+msgstr ""
+
+#. Author of the theme
+msgid "WebTend"
+msgstr ""
+
+#. Description of the theme
+msgid ""
+"Webtend team presents absolutely fresh and powerful WordPress theme. It "
+"combines new technologies and functional design that helps to showcase your "
+"content in better way. This WordPress theme is developed with attention to "
+"details, so you can create effective presentation of a website easily. Enjoy "
+"building web pages with our product!"
+msgstr ""
+
+#: includes/admin/class-admin-panel.php:45
+#: includes/admin/class-admin-panel.php:46
+msgid "Welcome"
+msgstr ""
+
+#: includes/admin/templates/welcome.php:29
+msgid "Welcome to"
+msgstr ""
+
+#: includes/library/required-plugin.php:34
+msgid "WooCommerce"
+msgstr ""
+
+#: includes/admin/templates/server-status.php:21
+msgid "WordPress Setting"
+msgstr ""
+
+#: comments.php:74
+msgid "Write Comment"
+msgstr ""
+
+#: includes/admin/templates/server-status.php:127
+msgid ""
+"You cannot upload images, themes, and plugins that have a size bigger than "
+"this value."
+msgstr ""
+
+#: includes/classes/class-comment-walker.php:69
+msgid "Your comment is awaiting moderation."
+msgstr ""

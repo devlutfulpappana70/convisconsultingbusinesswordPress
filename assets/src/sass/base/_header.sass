@@ -1,0 +1,58 @@
+/** ===== Default Header Header ===== **/
+.site-header
+	position: relative
+	z-index: 999
+
+	.header-container
+		max-width: 1650px
+		padding: 0 15px
+		margin: auto
+
+	.header-navigation
+		display: flex
+		align-items: center
+		justify-content: space-between
+
+.default-header
+	.header-navigation
+		min-height: 110px
+
+	.convis-nav-menu
+		display: flex
+		justify-content: flex-start
+		align-items: center
+		flex-grow: 1
+		margin-left: 75px
+
+		@include respond-below(c1367)
+			margin-left: 45px
+
+	.convis-button-wrapper
+		margin-left: auto
+		padding-left: 30px
+		flex: 0 0 auto
+
+		@include respond-below(md)
+			display: none
+
+		.convis-button
+			padding: 18px 30px 18px 30px
+
+	.navbar-toggler
+		margin-left: 30px
+
+.convis-transparent-header
+	.site-header
+		position: absolute
+		left: 0
+		top: 0
+		width: 100%
+		z-index: 999
+		background-color: transparent
+
+.admin-bar
+	&.convis-transparent-header .site-header
+		top: 32px
+
+		@media screen and (max-width: 782px)
+			top: 46px

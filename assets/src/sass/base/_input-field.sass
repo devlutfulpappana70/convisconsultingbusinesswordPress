@@ -1,0 +1,171 @@
+/** ===== Input Fields ===== **/
+input,
+button,
+select,
+optgroup,
+textarea
+	display: block
+	width: 100%
+	height: 60px
+	padding: 0 30px
+	color: $color-body
+	transition: 0.3s
+	+ffsw($font-primary, 16px, 500)
+	line-height: 1.4
+	border: 1px solid $color-border
+	border-radius: 0
+
+	&:focus
+		color: $color-headline
+		border-color: $color-primary
+
+textarea
+	height: 150px
+	padding-top: 20px
+
+select
+	word-wrap: normal
+
+select
+	appearance: none
+	-webkit-appearance: none
+	-moz-appearance: none
+	background-image: url("data:image/svg+xml;utf8,<svg viewBox='0 0 140 140' width='14' height='14' xmlns='http://www.w3.org/2000/svg'><g><path d='m121.3,34.6c-1.6-1.6-4.2-1.6-5.8,0l-51,51.1-51.1-51.1c-1.6-1.6-4.2-1.6-5.8,0-1.6,1.6-1.6,4.2 0,5.8l53.9,53.9c0.8,0.8 1.8,1.2 2.9,1.2 1,0 2.1-0.4 2.9-1.2l53.9-53.9c1.7-1.6 1.7-4.2 0.1-5.8z' fill='000'/></g></svg>") !important
+	background-position: right 20px top 50% !important
+	background-repeat: no-repeat !important
+
+	&::-ms-expand
+		display: none
+
+	&:focus
+		outline: transparent
+
+	option
+		background-color: $color-light
+		padding: 10px
+
+input[type="radio"],
+input[type="checkbox"]
+	display: inline-block
+	box-sizing: border-box
+	padding: 0
+	width: 15px
+	height: 15px
+	cursor: pointer
+
+input[type="color"]
+	width: 60px
+	height: 60px
+	padding: 0
+
+[type="number"]::-webkit-inner-spin-button,
+[type="number"]::-webkit-outer-spin-button
+	height: auto
+
+[type="search"]
+	outline-offset: -2px
+	-webkit-appearance: none
+
+	&::-ms-clear
+		display: none
+		width: 0
+		height: 0
+
+	&::-ms-reveal
+		display: none
+		width: 0
+		height: 0
+
+input[type="search"]::-webkit-search-decoration,
+input[type="search"]::-webkit-search-cancel-button,
+input[type="search"]::-webkit-search-results-button,
+input[type="search"]::-webkit-search-results-decoration
+	-webkit-appearance: none
+
+::-webkit-file-upload-button
+	font: inherit
+	-webkit-appearance: button
+
+[hidden]
+	display: none !important
+
+::placeholder
+	color: inherit
+	opacity: 1
+	font-size: inherit
+
+/** ===== Buttons ===== **/
+[role="button"]
+	cursor: pointer
+
+button,
+[type="button"],
+[type="reset"],
+[type="submit"]
+	-webkit-appearance: button
+
+button:not(:disabled),
+[type="button"]:not(:disabled),
+[type="reset"]:not(:disabled),
+[type="submit"]:not(:disabled)
+	cursor: pointer
+
+button::-moz-focus-inner,
+[type="button"]::-moz-focus-inner,
+[type="reset"]::-moz-focus-inner,
+[type="submit"]::-moz-focus-inner
+	padding: 0
+	border-style: none
+
+input[type="reset"],
+input[type="submit"],
+button[type="submit"]
+	width: auto
+	padding: 15px 40px
+	+ffsw($font-primary, 16px, 700)
+	line-height: 1.4
+	text-transform: capitalize
+	text-decoration: none
+	background-color: $color-primary
+	color: $color-white
+	border: none
+	border-radius: 0
+
+	&:hover
+		background-color: $color-secondary
+		color: $color-white
+
+button[type="submit"] i
+	margin-left: 10px
+
+.wpcf7-form-control-wrap
+	display: block
+
+.wpcf7-not-valid-tip
+	margin-top: 10px
+
+label
+	display: block
+	cursor: pointer
+	+fsw(16px, 600)
+	color: $color-headline
+	margin: 0 0 10px
+
+.wpcf7-spinner
+	position: absolute
+	left: 50%
+	transform: translateX(-50%)
+	bottom: 15px
+	margin: 0
+
+.input-filed
+	margin-bottom: 30px
+
+	&.mb-15
+		margin-bottom: 15px
+
+.mf-checkbox-option label
+	color: inherit
+
+.metform-btn
+	height: auto

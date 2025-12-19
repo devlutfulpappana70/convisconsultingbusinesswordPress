@@ -1,0 +1,426 @@
+/** ===== Widget ===== **/
+.widget
+	&:not(:last-child)
+		margin-bottom: 60px
+
+	&.widget_block ul,
+	&.widget_block ol,
+	ul,
+	ol
+		padding: 0
+		list-style: none
+		margin: 0
+
+		li
+			margin: 0
+
+	.widget-title
+		font-size: 24px
+		margin: 0 0 35px
+		padding: 0 0 25px
+		border-bottom: 1px solid $color-border
+		position: relative
+
+	a
+		color: $color-body
+
+		&:hover
+			color: $color-primary
+
+	&.widget_block .wp-block-categories,
+	&.widget_block .wp-block-archives,
+	&.widget_categories,
+	&.widget_archive
+		li
+			display: flex
+			flex-wrap: wrap
+			justify-content: space-between
+			color: $color-body
+			+fsw( 16px, 500 )
+			text-transform: capitalize
+			line-height: 1.4
+
+			&:not(:last-child)
+				margin-bottom: 18px
+
+			.children
+				margin-top: 18px
+				padding-left: 30px
+				width: 100%
+				flex: 0 0 100%
+
+			a
+				position: relative
+				max-width: calc(100% - 30px)
+				transition: 0.3s
+
+				&::before
+					content: "\f105"
+					+ffsw("Font Awesome 5 Pro", 14px, 400)
+					vertical-align: middle
+					margin-right: 15px
+
+				&:hover
+					padding-left: 8px
+
+	&.widget_calendar
+		caption
+			+fsw(16px, 600)
+			color: $color-white
+			background-color: $color-primary
+			text-align: center
+			margin: 0
+			padding: 10px
+
+		table
+			margin: 0 0 15px
+			text-align: center
+
+			th
+				border-top: 0
+
+			td
+				&#today
+					color: $color-white
+					background-color: $color-primary
+
+				a
+					color: $color-white
+
+		.wp-calendar-nav
+			display: flex
+			justify-content: space-between
+			align-items: center
+			+fsw(15px, 500)
+
+			a
+				color: $color-headline
+
+				&:hover
+					color: $color-primary
+
+	&.widget_block .wp-block-latest-posts,
+	&.widget_pages,
+	&.widget_meta,
+	&.widget_nav_menu,
+	&.widget_recent_entries
+		li
+			&:not(:last-child)
+				margin-bottom: 10px
+
+			.children,
+			.sub-menu
+				margin-top: 10px
+				padding-left: 30px
+
+			a
+				+fsw( 16px, 500 )
+				line-height: 1.4
+				position: relative
+
+				&:hover
+					padding-left: 5px
+
+	&.widget_recent_entries
+		li a
+			font-weight: 500
+			line-height: 1.5
+
+	&.widget_block .wp-block-latest-comments,
+	&.widget_recent_comments
+		li
+			&:not(:last-child)
+				margin-bottom: 10px
+
+			a
+				color: $color-headline
+				+fsw( 16px, 500 )
+
+				line-height: 1.8
+
+				&:hover
+					color: $color-primary
+
+			.comment-author-link
+				a
+					font-weight: 600
+
+	&.widget_rss
+		.rss-widget-title
+			color: $color-headline
+
+		li
+			&:not(:last-child)
+				margin-bottom: 25px
+
+			a.rsswidget
+				+fsw(18px, 700)
+				display: block
+				color: $color-headline
+				margin-bottom: 5px
+				line-height: 1.6
+
+				@include respond-below(c480)
+					font-size: 16px
+
+				&:hover
+					color: $color-primary
+
+			span.rss-date,
+			cite
+				display: block
+				font-size: 14px
+				margin-bottom: 10px
+				font-weight: 500
+
+			cite
+				margin-top: 10px
+				margin-bottom: 0
+				display: block
+
+	.wp-block-rss__item
+		&:not(:last-child)
+			margin-bottom: 20px
+
+		.wp-block-rss__item-title a
+			+fsw(18px, 700)
+			display: block
+			color: $color-headline
+			margin-bottom: 5px
+			line-height: 1.4
+
+			&:hover
+				color: $color-primary
+
+		.wp-block-rss__item-publish-date
+			display: block
+			font-size: 14px
+			margin-bottom: 10px
+			font-weight: 500
+
+		.wp-block-rss__item-author
+			margin-bottom: 15px
+			display: block
+
+	&.widget_text
+		font-size: 16px
+
+		.wp-caption-text
+			padding: 0
+
+		@include respond-below(c480)
+			font-size: 15px
+
+	&.widget_tag_cloud
+		.tagcloud
+			display: flex
+			flex-wrap: wrap
+			margin: -10px 0 0 -10px
+
+			a
+				font-size: 14px !important
+				font-weight: 600
+				text-transform: capitalize
+				line-height: 1
+				padding: 14px 20px
+				margin: 10px 0 0 10px
+				transition: 0.3s
+				color: $color-headline
+				border: 1px solid $color-border
+				background-color: transparent
+
+				&:hover
+					background-color: $color-primary
+					border-color: $color-primary
+					color: $color-white
+
+	&.widget_search
+		form
+			position: relative
+
+		input
+			padding: 0 50px 0 30px
+			background-color: $color-light
+			border-color: transparent
+
+			&:focus
+				border-color: $color-primary
+
+		input[type=submit],
+		button[type=submit]
+			padding: 0
+			background-color: transparent
+			color: $color-headline
+			position: absolute
+			right: 30px
+			top: 50%
+			transform: translateY(-50%)
+			width: auto
+			height: auto
+
+	&.widget_block.widget_search
+		.wp-block-search__label
+			+fsw(16px, 500)
+			color: $color-headline
+			display: block
+			margin-bottom: 15px
+
+		.wp-block-search__input
+			padding: 0 30px
+			height: 60px
+			border: 1px solid transparent
+			background-color: $color-light
+
+			&:focus
+				border-color: $color-primary
+
+		.wp-block-search__button
+			min-width: 90px
+			height: 60px
+			position: static
+			font-size: 14px
+			padding: 0
+			transform: translateX(0)
+			background-color: $color-primary
+			color: $color-white
+			border: 1px solid $color-primary
+
+			&:hover
+				background-color: $color-secondary
+				color: $color-white
+				border-color: $color-secondary
+
+		.wp-block-search__button-inside
+			.wp-block-search__inside-wrapper
+				border-color: $color-border
+
+			.wp-block-search__button
+				margin: 0
+				min-width: 60px
+
+				svg
+					fill: $color-secondary
+
+	.blocks-gallery-grid .blocks-gallery-image,
+	.blocks-gallery-grid .blocks-gallery-item,
+	.wp-block-gallery .blocks-gallery-image,
+	.wp-block-gallery .blocks-gallery-item
+		margin: 0 1em 1em 0
+
+	.blocks-gallery-grid .blocks-gallery-image:last-child,
+	.blocks-gallery-grid .blocks-gallery-item:last-child,
+	.wp-block-gallery .blocks-gallery-image:last-child,
+	.wp-block-gallery .blocks-gallery-item:last-child
+		margin-right: 0
+
+	.gallery
+		margin-bottom: 0
+
+	&.widget_block
+		h1,
+		h2,
+		h3,
+		h4,
+		h5,
+		h6
+			font-size: 24px
+			margin: 0 0 25px
+
+		&.widget_recent_entries
+			.wp-block-latest-posts__post-title
+				font-weight: 600
+				color: $color-headline
+
+			.wp-block-latest-comments__comment-date
+				font-weight: 600
+
+	&.convis-wp-recent-posts
+		ul
+			margin: 0
+			padding: 0
+
+			li
+				margin: 0
+				display: flex
+				align-items: center
+
+				&:not(:last-child)
+					margin-bottom: 30px
+
+			.post-thumbnail
+				width: 100px
+				height: 100px
+				flex: 0 0 100px
+				overflow: hidden
+				margin-right: 30px
+
+				@include respond-below(c480)
+					width: 80px
+					height: 80px
+					flex: 0 0 80px
+					margin-right: 20px
+
+				img
+					width: 100%
+					height: 100%
+					object-fit: cover
+					object-position: center
+
+			.post-title
+				font-size: 18px
+				margin: 0 0 15px
+
+				@include respond-below(c480)
+					font-size: 16px
+
+				a
+					color: inherit
+
+			.time
+				font-size: 14px
+				display: flex
+				align-items: center
+				line-height: 1
+
+				i
+					margin-right: 5px
+
+	&.convis-wp-cta
+		position: relative
+		z-index: 1
+		padding: 60px 50px
+
+		&::before
+			content: ""
+			position: absolute
+			left: 0
+			top: 0
+			width: 100%
+			height: 100%
+			z-index: -1
+			background: $color-dark
+			opacity: 0.8
+
+		.cta-background
+			position: absolute
+			left: 0
+			top: 0
+			width: 100%
+			height: 100%
+			z-index: -2
+			background-size: cover
+			background-position: center
+			background-repeat: no-repeat
+			background-color: $color-dark
+
+		.widget-title
+			color: $color-white
+			margin: 0
+			padding: 0
+			border: none
+			font-size: 26px
+			line-height: 1.5
+
+		.convis-button
+			margin-top: 120px
+			color: $color-white

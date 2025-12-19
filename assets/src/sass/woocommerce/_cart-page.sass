@@ -1,0 +1,210 @@
+/** ===== Cart Page ===== **/
+body.woocommerce-cart
+	.woocommerce-cart-form
+		.actions
+			text-align: right !important
+
+			.button
+				height: 55px
+				padding: 10px 35px
+				width: auto
+				font-size: 15px
+
+				&:disabled[disabled]
+					opacity: 0.7
+					color: $color-white
+
+					&:hover
+						background-color: $color-secondary
+
+		.shop_table
+			border-width: 0 0 0 1px
+			border-radius: 0
+
+			@media only screen and (max-width: 768px)
+				border-top-width: 1px
+
+			thead th
+				+ffsw( $font-secondary, 16px, 700 )
+				padding: 15px
+				border-left-color: transparent
+				text-align: center
+
+			tbody td
+				text-align: center
+				padding: 18px 15px
+				border-left-color: transparent
+
+				&.actions
+					padding: 25px
+
+					.coupon
+						@media only screen and (max-width: 768px)
+							padding-bottom: 20px
+
+					.input-text
+						width: 200px !important
+						height: 55px
+						padding: 0 25px
+						margin-right: 20px !important
+						border-color: $color-border
+
+						&:focus
+							border-color: $color-primary
+
+						@media only screen and (max-width: 768px)
+							width: 100% !important
+							margin: 0 0 10px !important
+
+					.button
+						@media only screen and (max-width: 768px)
+							width: 100%
+							float: none
+
+				.quantity .qty
+					width: 80px
+					height: 50px
+					border-radius: 0
+					font-size: 15px !important
+					color: $color-headline
+					padding: 0
+					margin: auto
+
+					@media only screen and (max-width: 768px)
+						margin: 0 0 0 auto
+
+		tbody
+			.product-name
+				+ffsw( $font-secondary, 16px, 600 )
+				a
+					color: $color-headline
+
+					&:hover
+						color: $color-primary
+
+				dl.variation
+					display: none
+
+			.product-price,
+			.product-subtotal
+				color: $color-headline
+				+fsw( 15px, 600 )
+
+				ins
+					color: $color-headline
+					background-color: transparent
+
+			.product-thumbnail
+				text-align: center !important
+				min-width: 120px
+
+				a
+					display: block
+
+					img
+						width: 100%
+						max-width: 80px
+
+			.product-remove
+				a.remove
+					font-size: 18px
+					padding: 0 !important
+					font-weight: 500
+					color: $color-white !important
+					background-color: $color-primary
+					transition: 0.3s
+					margin: auto
+					width: 25px
+					height: 25px
+					line-height: 25px
+
+					&:hover
+						color: $color-white !important
+						background-color: $color-secondary
+
+		.shop_table_responsive td::before
+			color: $color-headline
+
+	.cart-collaterals
+		margin-top: 80px
+
+		.cart_totals
+			padding: 40px 50px
+			background-color: $color-white
+			box-shadow: 0px 3px 60px 0px rgba(102, 83, 232, 0.1)
+			width: 40%
+
+			@include respond-below(lg)
+				width: 60%
+				padding-left: 40px
+				padding-right: 40px
+
+			@include respond-below(md)
+				padding: 30px
+				width: 100%
+
+			> h2
+				font-size: 24px
+				margin-bottom: 30px
+				text-transform: capitalize
+
+			table
+				border-left: 0
+				border-right: 0
+				border-bottom: 0
+				margin: 0
+
+			th
+				vertical-align: middle !important
+				color: $color-headline
+				border: 1px solid $color-border
+				border-right: 0
+				padding: 15px
+
+			td
+				border: 1px solid $color-border
+				padding: 15px
+
+			.order-total
+				th,
+				td
+					color: $color-headline
+					font-weight: 600
+
+			.woocommerce-shipping-calculator
+				p
+					margin-bottom: 0
+
+				input,
+				.select2-container .select2-selection--single
+					background-color: $color-white
+					height: 55px
+					font-size: 15px
+
+				.button
+					border: none
+					height: 45px
+
+				.shipping-calculator-button
+					color: $color-primary
+					font-weight: 600
+
+					&:hover
+						color: $color-headline
+
+				.shipping-calculator-form
+					padding-top: 10px
+
+			.form-row-wide > span
+				display: block
+
+			.wc-proceed-to-checkout
+				padding: 25px 0 0
+
+				.checkout-button
+					margin-bottom: 0
+					width: 100%
+					padding: 18px 30px
+					+fsw(16px, 600)
+					color: $color-white
+					background-color: $color-primary

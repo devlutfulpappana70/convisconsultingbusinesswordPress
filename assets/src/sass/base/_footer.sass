@@ -1,0 +1,78 @@
+/** ===== Footer ===== **/
+.site-footer
+	margin-top: auto
+
+	&.default-footer
+		background-color: $color-dark
+
+	.footer-widgets
+		padding: 80px 0
+
+		.footer-widget-wrap
+			display: grid
+			grid-template-columns: repeat(4, 1fr)
+			grid-column-gap: 30px
+			grid-row-gap: 50px
+			align-items: flex-start
+
+			@include respond-below(lg)
+				grid-template-columns: repeat(2, 1fr)
+
+			@include respond-below(md)
+				grid-template-columns: repeat(1, 1fr)
+
+		.widget-title
+			padding: 0
+			border: none
+			color: $color-white
+
+		.widget
+			margin: 0
+
+			&,
+			a
+				color: $color-footer
+
+			a:hover
+				color: $color-white
+
+			table,
+			th,
+			td
+				border-color: rgba(255, 255, 255, 0.2)
+
+			th,
+			.wp-caption-text
+				color: $color-white
+
+			&.widget_rss li a.rsswidget
+				color: $color-white
+
+			&.widget_tag_cloud .tagcloud a
+				color: $color-footer
+				border-color: rgba(255, 255, 255, 0.2)
+
+				&:hover
+					color: $color-white
+					border-color: $color-primary
+
+			&.convis-wp-recent-posts
+				.post-title
+					a
+						color: $color-white
+
+			&.convis-wp-cta
+				background-color: $color-headline
+
+				.convis-button
+					color: $color-white
+
+	.footer-copyright
+		font-size: 16px
+		padding: 25px 0
+		text-align: center
+		background-color: $color-secondary
+
+		p
+			margin: 0
+			color: $color-footer

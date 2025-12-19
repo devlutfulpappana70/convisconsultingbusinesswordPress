@@ -1,0 +1,59 @@
+/** ===== Accordion ===== **/
+.convis-accordion
+	.accordion-item
+		transition: 0.3s
+
+		.accordion-header
+			color: $color-headline
+			+ffsw( $font-secondary, 20px, 600 )
+			line-height: 1.35
+			cursor: pointer
+			display: flex
+			justify-content: space-between
+			padding: 18px 0
+			border-bottom: 1px solid $color-border
+
+			@include respond-below(md)
+				font-size: 18px
+
+			.icons
+				position: relative
+				font-size: 16px
+				text-align: right
+				flex: 0 0 auto
+				margin-left: 25px
+				color: $color-headline
+				transition: 0.3s
+
+				span
+					position: absolute
+					right: 0
+					top: 50%
+					transform: translate(0, -50%)
+					transition: 0.2s
+					visibility: visible
+					opacity: 1
+
+				.icon-close
+					visibility: hidden
+					opacity: 0
+
+				.fas
+					font-family: "Font Awesome 5 Pro"
+					font-weight: 400
+
+			&.active-header
+				.icon-close
+					visibility: visible
+					opacity: 1
+
+				.icon-open
+					visibility: hidden
+					opacity: 0
+
+		.accordion-content
+			padding: 20px 0
+			border-bottom: 1px solid $color-border
+
+			p:last-of-type
+				margin: 0

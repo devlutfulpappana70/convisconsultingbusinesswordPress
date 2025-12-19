@@ -1,0 +1,122 @@
+/** ===== Pricing Table ===== **/
+.convis-pricing-table
+	position: relative
+	z-index: 1
+	line-height: 1
+	background-color: #F0F4F9
+	padding: 40px 50px
+
+	@include respond-below(xl)
+		padding: 40px
+
+	.table-title
+		font-size: 20px
+		margin: 0
+
+	.table-content
+		display: flex
+		flex-direction: column
+
+	.table-price
+		margin-top: 25px
+
+		.table-currency
+			+ffsw( $font-secondary, 22px, 600 )
+			color: $color-headline
+			letter-spacing: -0.02em
+			margin-right: 5px
+			vertical-align: top
+
+		.table-price-text
+			+ffsw( $font-secondary, 75px, 700 )
+			line-height: 0.75
+			color: $color-headline
+			letter-spacing: -0.02em
+
+			@include respond-below(xl)
+				font-size: 52px
+
+		.table-period
+			+ffsw( $font-primary, 20px, 700 )
+			color: $color-body
+			letter-spacing: -0.02em
+			margin-left: 10px
+			vertical-align: bottom
+
+			@include respond-below(xl)
+				font-size: 18px
+
+			&.display-block
+				display: block
+				margin-left: 0
+				margin-top: 25px
+
+	.table-desc
+		margin: 25px 0 0
+		font-size: 16px
+		line-height: 1.8
+
+	.features-list
+		margin: 40px 0 0
+		padding: 0
+		list-style: none
+
+		li
+			display: flex
+			align-items: center
+
+			&:not(:last-child)
+				margin-bottom: 10px
+
+			.feature-icon
+				font-size: 20px
+				margin-right: 10px
+				color: $color-primary
+
+				@include respond-below(c480)
+					font-size: 18px
+
+				.fa-check
+					font-family: "Font Awesome 5 Pro"
+					font-weight: 400
+
+			.feature-text
+				+fsw(16px, 600)
+				line-height: 1.6
+
+				@include respond-below(c480)
+					font-size: 15px
+
+	.table-btn
+		margin-top: 40px
+
+	.convis-button
+		width: 100%
+		background-color: $color-white
+		box-shadow: 0px 4px 60px rgba(0, 0, 0, 0.07)
+
+		.button-text
+			color: $color-headline
+
+		&::before,
+		&::after
+			background-color: $color-primary
+
+		&:hover
+			box-shadow: none
+
+			.button-text
+				color: $color-white
+
+
+	.table-badge
+		position: absolute
+		right: 0
+		top: 0
+		z-index: 2
+		background-color: $color-primary
+		color: $color-white
+		+ffsw( $font-secondary, 14px, 700 )
+		font-size: 14px
+		text-transform: uppercase
+		padding: 8px 15px

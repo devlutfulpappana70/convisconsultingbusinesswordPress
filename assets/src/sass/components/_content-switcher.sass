@@ -1,0 +1,64 @@
+/** ===== Content Switcher ===== **/
+.convis-content-switcher
+	.switcher-btn-wrapper
+		display: flex
+		justify-content: center
+		margin-bottom: 40px
+
+		.switcher-btns
+			display: flex
+			align-items: center
+			justify-content: center
+			background-color: $color-primary
+			border-radius: 0
+			padding: 18px 30px
+			line-height: 1
+
+		.switch-btn
+			color: $color-white
+			+ffsw( $font-secondary, 16px, 700 )
+
+		.switcher-input-label
+			position: relative
+			margin: 0
+			display: flex
+			align-items: center
+			justify-content: center
+			width: 40px
+			height: 20px
+			margin: 0 15px
+
+		.switcher-checkbox
+			width: 0
+			height: 0
+			opacity: 0
+
+		.switcher-slider
+			position: absolute
+			left: 0
+			top: 0
+			right: 0
+			bottom: 0
+			background-color: $color-white
+			border-radius: 10px
+			cursor: pointer
+
+			&::before
+				content: ""
+				position: absolute
+				left: 0
+				width: 20px
+				height: 20px
+				background-color: $color-secondary
+				border-radius: 20px
+				transition: 0.3s
+				transition-duration: 300ms
+
+		input:checked+.switcher-slider
+			&::before
+				transform: translateX(100%)
+
+	.switcher-content-container
+		.switcher-content-wrap
+			&:not(.active)
+				display: none

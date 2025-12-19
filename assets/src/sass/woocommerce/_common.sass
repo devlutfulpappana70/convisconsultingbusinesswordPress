@@ -1,0 +1,126 @@
+/** ===== WooCommerce Common ===== **/
+body.woocommerce,
+body.woocommerce-page
+    span.onsale
+        display: flex
+        align-items: center
+        justify-content: center
+        height: 30px
+        padding: 0 15px
+        +fsw(14, 600)
+        line-height: 1.4
+        border-radius: 0
+        min-width: inherit
+        min-height: inherit
+        text-align: center
+        text-transform: capitalize
+        color: $color-white
+        background-color: $color-primary
+        margin: 0 !important
+        top: 20px !important
+        left: auto !important
+        right: 20px !important
+        z-index: 2
+
+    .button,
+    .single_add_to_cart_button,
+    .single_add_to_cart_button.alt,
+    #respond input#submit,
+    .actions .button,
+    .wc-forward
+        position: relative
+        z-index: 1
+        +ffsw( $font-primary, 16px , 700 )
+        line-height: 1.25
+        text-transform: capitalize
+        text-decoration: none
+        border: none
+        border-radius: 0
+        background-color: $color-primary
+        color: $color-white
+        overflow: hidden
+        padding: 20px 35px
+        transition: 0.3s
+        display: inline-flex
+        align-items: center
+        justify-content: center
+        cursor: pointer
+
+        &:hover
+            color: $color-white
+            background-color: $color-secondary
+
+    .woocommerce-message,
+    .woocommerce-info
+        color: $color-headline
+        background-color: $color-light
+        border-color: $color-primary
+        display: flex
+        align-items: center
+        justify-content: space-between
+        +fsw(16px, 600)
+
+        @include respond-below(md)
+            font-size: 15px
+
+        &::before
+            color: $color-primary
+            top: 50%
+            transform: translateY(-50%)
+
+        &::after
+            display: none
+
+        .button
+            order: 22
+            padding: 15px 30px
+            font-size: 15px
+
+            @include respond-below(md)
+                padding: 15px 25px
+                font-size: 14px
+
+    table.shop_table
+        border-color: $color-border
+        border-radius: 0
+        margin: 0
+
+        td
+            border-top: none
+
+    form .form-row
+        padding: 0 0 10px
+
+    .select2-container
+        height: 60px
+
+        .select2-selection--single
+            height: 60px
+            width: 100%
+            display: flex
+            align-items: center
+            border: 1px solid $color-border
+            border-radius: 0
+
+            .select2-selection__rendered
+                padding: 0 30px
+                color: $color-body
+
+            .select2-selection__arrow
+                top: 14px
+                right: 10px
+
+        span.selection
+            display: block
+
+        .select2-search__field
+            border-color: $color-border
+            height: 55px
+            padding: 0 30px
+
+        .select2-dropdown
+            border-color: $color-border
+
+            .select2-results__option
+                padding: 6px 15px
+                font-size: 14px

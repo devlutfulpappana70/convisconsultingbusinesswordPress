@@ -1,0 +1,240 @@
+/** ===== Comments Template ===== **/
+.comments-area
+	margin-top: 100px
+
+	.comments-title
+		font-size: 28px
+		margin: 0 0 50px
+		position: relative
+		line-height: 1.2
+
+		@include respond-below(lg)
+			font-size: 26px
+
+	.comment-respond
+		padding: 50px
+		background-color: $color-light
+
+		@include respond-below(md)
+			padding: 40px
+
+		@include respond-below(c480)
+			padding: 50px 30px
+
+		.comment-reply-title
+			margin: 0 0 10px
+
+			small
+				font-size: 70%
+				margin-left: 5px
+
+				a
+					color: $color-primary
+
+		form
+			display: flex
+			flex-wrap: wrap
+
+		p
+			margin: 0
+
+			@include respond-below(md)
+				font-size: 15px
+
+		.logged-in-as
+			margin-bottom: 30px
+
+		input[type='text'],
+		input[type='email'],
+		input[type='url'],
+		textarea
+			border-color: transparent
+
+			&:focus
+				border-color: $color-secondary
+
+			@include respond-below(md)
+				font-size: 15px
+
+		textarea
+			height: 150px
+
+		.comment-notes
+			order: -3
+			display: block
+			margin-bottom: 35px
+			width: 100%
+
+			@include respond-below(c480)
+				font-size: 15px
+
+			.required-field-message
+				font-weight: 500
+
+		.comment-form-comment,
+		.comment-form-url,
+		.comment-form-cookies-consent,
+		.comment-form-author,
+		.comment-form-email
+			margin-bottom: 20px
+
+		.comment-form-comment,
+		.comment-form-url,
+		.comment-form-cookies-consent
+			flex: 0 0 100%
+
+		.comment-form-author,
+		.comment-form-email
+			flex: 0 0 50%
+			order: -2
+
+			@include respond-below(c480)
+				flex: 0 0 100%
+
+		.comment-form-url
+			order: -1
+
+		.comment-form-author
+			padding-right: 10px
+
+			@include respond-below(c480)
+				padding-right: 0
+
+		.comment-form-email
+			padding-left: 10px
+
+			@include respond-below(c480)
+				padding-left: 0
+
+		.comment-form-cookies-consent
+			display: flex
+			align-items: flex-start
+
+			#wp-comment-cookies-consent
+				flex: 0 0 auto
+				margin-right: 10px
+				position: relative
+				top: 5px
+
+			label
+				color: $color-body
+				display: inline-block
+				margin: 0
+				font-size: 16px
+				line-height: 1.6
+
+				@include respond-below(md)
+					font-size: 15px
+
+		.form-submit
+			flex: 0 0 100%
+
+		.submit-btn
+			border: none
+			height: 55px
+			margin-top: 10px
+
+			&:hover
+				border-color: $color-primary
+
+	.comment-list
+		margin: 0 0 80px
+		padding: 0
+		list-style: none
+		line-height: 1
+
+		li
+			margin: 0 0 30px
+			padding: 0 0 30px
+			border-bottom: 1px solid $color-border
+
+		.children
+			margin: 30px 0 0 35px
+			padding: 30px 0 0
+			list-style: none
+			border-top: 1px solid $color-border
+
+			@include respond-below( c480 )
+				margin: 0 0 0 30px
+
+			li
+				&:last-child
+					padding: 0
+					margin: 0
+					border: none
+
+		.comment-respond
+			margin-top: 40px
+
+		.comment-body
+			display: flex
+
+			@include respond-below( md )
+				flex-direction: column
+
+			.comment-avatar
+				flex: 0 0 100px
+				margin-right: 40px
+
+				@include respond-below( md )
+					margin-right: 0
+					margin-bottom: 30px
+
+				img
+					border-radius: 50%
+
+
+			.author-info
+				.date
+					margin-bottom: 25px
+
+			.comment-content
+				flex-grow: 1
+				position: relative
+				z-index: 1
+
+				img
+					margin: 15px 0
+
+				li
+					margin-bottom: 10px
+					padding: 0
+					border: none
+
+				.name
+					+ffsw( $font-primary, 18px, 700 )
+					text-transform: capitalize
+					margin: 0 0 20px
+					display: flex
+					align-items: center
+
+					.date
+						+ffsw( $font-primary, 16px, 400 )
+						display: block
+						margin: 0
+						padding-left: 20px
+						position: relative
+						color: $color-body
+
+				.comment-text
+					font-size: 16px
+					line-height: 1.8
+
+					p:last-of-type
+						margin: 0
+
+				.comment-reply-link
+					margin-top: 20px
+					+fsw(15px, 700)
+					color: $color-body
+
+					i
+						margin-left: 10px
+
+					&:hover
+						color: $color-primary
+
+	.no-comments
+		margin: 0
+		+ffsw( $font-secondary, 18px, 700 )
+		color: $color-headline

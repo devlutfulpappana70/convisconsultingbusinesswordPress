@@ -1,0 +1,83 @@
+// Make Container
+=container($width)
+    max-width: $width
+    margin-left: auto
+    margin-right: auto
+
+// Font Family Size
+=ffs($family, $size)
+    font-family: $family
+    font-size: $size
+
+// Font Size Weight
+=fsw($size, $weight)
+    font-size: $size
+    font-weight: $weight
+
+// Font family Weight
+=ffw($family, $weight)
+    font-family: $family
+    font-weight: $weight
+
+// Font family size weight
+=ffsw($family, $size, $weight)
+    font-family: $family
+    font-size: $size
+    font-weight: $weight
+
+// Display Flex Center
+=flex-center($align:center, $justify:center)
+    display: flex
+    align-items: $align
+    justify-content: $justify
+
+// Display Flex Center
+=inline-flex-center($align:center, $justify:center)
+    display: inline-flex
+    align-items: $align
+    justify-content: $justify
+
+// Grid
+=grid($column:3,$raw-gap: 30px, $column-gap: 30px)
+    display: grid
+    grid-template-columns: repeat($column, 1fr)
+    grid-row-gap: $raw-gap
+    grid-column-gap: $column-gap
+
+// Respond above.
+@mixin respond-above($breakpoint)
+    @if map-has-key($breakpoints, $breakpoint)
+        $breakpoint-value: map-get($breakpoints, $breakpoint)
+
+        @media only screen and (min-width: $breakpoint-value)
+            @content
+
+    @else
+        @warn 'Invalid breakpoint: #{$breakpoint}.'
+
+// Respond Below
+@mixin respond-below($breakpoint)
+    @if map-has-key($breakpoints, $breakpoint)
+        $breakpoint-value: map-get($breakpoints, $breakpoint)
+
+        @media only screen and (max-width: ($breakpoint-value - 1))
+            @content
+
+    @else
+        @warn 'Invalid breakpoint: #{$breakpoint}.'
+
+// Respond Between
+@mixin respond-between($lower, $upper)
+    @if map-has-key($breakpoints, $lower) and map-has-key($breakpoints, $upper)
+        $lower-breakpoint: map-get($breakpoints, $lower)
+        $upper-breakpoint: map-get($breakpoints, $upper)
+
+        @media only screen and (min-width: $lower-breakpoint) and (max-width: ($upper-breakpoint - 1))
+            @content
+
+    @else
+        @if (map-has-key($breakpoints, $lower) ==false)
+            @warn 'Your lower breakpoint was invalid: #{$lower}.'
+
+        @if (map-has-key($breakpoints, $upper) ==false)
+            @warn 'Your upper breakpoint was invalid: #{$upper}.'

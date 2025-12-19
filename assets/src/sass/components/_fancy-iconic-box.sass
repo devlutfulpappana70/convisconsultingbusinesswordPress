@@ -1,0 +1,381 @@
+/** ===== Fancy Iconic Box ===== **/
+.convis-fancy-iconic-box
+	position: relative
+	line-height: 1
+	--icon-spacing: 30px
+	z-index: 1
+	display: flex
+	align-items: center
+
+	&,
+	.icon,
+	.icon::after,
+	.title,
+	.subtitle,
+	.box-url-icon,
+	.divider,
+	&::before
+		transition: 0.3s
+
+	.icon
+		+inline-flex-center
+		line-height: 0.5
+		font-size: 50px
+		flex: 0 0 auto
+		margin-right: var(--icon-spacing)
+		position: relative
+		z-index: 1
+
+	.content
+		flex-grow: 1
+
+		@include respond-below(md)
+			width: 100%
+
+	.box-url-icon
+		+inline-flex-center
+		flex: 0 0 auto
+		width: 50px
+		height: 50px
+		border-radius: 50%
+		font-size: 16px
+		border: 1px solid $color-border
+		background-color: $color-white
+		color: $color-headline
+		margin-left: 30px
+
+		i
+			transform: rotate(-45deg)
+
+	.title,
+	.subtitle
+		margin: 0
+
+	.title a
+		transition: none
+		color: inherit
+
+	.wrapper-url
+		position: absolute
+		left: 0
+		top: 0
+		width: 100%
+		height: 100%
+		z-index: 3
+
+	&::before
+		content: ""
+		position: absolute
+		left: 0
+		top: 0
+		width: 100%
+		height: 100%
+		z-index: -1
+		opacity: 0
+		visibility: hidden
+
+	&:hover
+		&::before
+			opacity: 1
+			visibility: visible
+
+	&.design-one,
+	&.design-two,
+	&.design-three,
+	&.design-five
+		@include respond-below(c480)
+			flex-direction: column
+			align-items: flex-start
+
+		.box-url-icon
+			@include respond-below(c480)
+				margin-left: 0
+				margin-top: 30px
+
+		.icon
+			@include respond-below(c480)
+				margin-left: 0
+				margin-bottom: var(--icon-spacing)
+
+	&.design-one
+		background-color: $color-white
+		padding: 35px 40px
+
+		@include respond-below(md)
+			padding: 35px 25px
+
+		@include respond-below(c480)
+			padding: 35px
+
+		.icon
+			width: 70px
+			height: 60px
+			color: $color-primary
+
+			&::after
+				position: absolute
+				bottom: 0
+				right: 0
+				content: ""
+				width: 100%
+				height: calc( 100% - 20px )
+				background-color: $color-light
+				clip-path: polygon(0 35%, 100% 0, 100% 100%, 0% 100%)
+				z-index: -1
+
+		.title
+			font-size: 24px
+			line-height: 1.4
+
+			@include respond-below(xl)
+				font-size: 20px
+
+			@include respond-below(md)
+				font-size: 18px
+
+		.subtitle
+			font-size: 16px
+			line-height: 1.7
+
+			@include respond-below(md)
+				font-size: 15px
+
+		.divider
+			display: block
+			margin: 15px 0
+			width: 80%
+			height: 1px
+			background-color: #d9d9d9
+
+		.box-url-icon
+			@include respond-below(md)
+				margin-left: 20px
+
+			@include respond-below(c480)
+				margin-left: 0
+				margin-top: 30px
+
+		&::before
+			background-color: $color-primary
+
+		&:hover
+			.title,
+			.subtitle
+				color: $color-white
+
+			.box-url-icon
+				border-color: $color-white
+
+			.icon
+				color: $color-white
+
+				&::after
+					background-color: rgba(255, 255, 255, 0.15)
+
+	&.design-two
+		--icon-spacing: 80px
+		margin-bottom: 35px
+		padding-bottom: 35px
+		border-bottom: 1px solid $color-border
+
+		@include respond-below(xl)
+			--icon-spacing: 45px
+
+		@include respond-below(md)
+			--icon-spacing: 35px
+
+		.icon
+			color: $color-primary
+
+		.content
+			display: flex
+			flex-direction: column-reverse
+
+		.subtitle
+			font-size: 16px
+			line-height: 1.4
+			margin-bottom: 10px
+
+		.title
+			font-size: 24px
+
+			@include respond-below(xl)
+				font-size: 20px
+
+		&:hover
+			border-color: $color-primary
+
+			.title a
+				text-decoration: underline
+				text-underline-offset: 3px
+
+			.box-url-icon
+				border-color: $color-primary
+				background-color: $color-primary
+				color: $color-white
+
+	&.design-three
+		padding: 5px 35px 5px 5px
+		background-color: $color-white
+		box-shadow: 0px 4px 60px rgba(0, 0, 0, 0.1)
+
+		@include respond-below(lg)
+			--icon-spacing: 25px
+
+		@include respond-below(c480)
+			padding: 30px
+
+		.icon
+			width: 105px
+			height: 105px
+			clip-path: polygon(calc( 100% - 30px ) 0, 100% 50%, calc( 100% - 30px ) 100%, 0 100%, 0 0)
+			background-color: $color-primary
+			color: $color-white
+			justify-content: flex-start
+
+			@include respond-below(lg)
+				width: 90px
+				height: 90px
+				clip-path: polygon(calc(100% - 20px) 0, 100% 50%, calc(100% - 20px) 100%, 0 100%, 0 0)
+				font-size: 45px
+
+			@include respond-below(c480)
+				justify-content: center
+				align-items: flex-start
+				clip-path: polygon(100% 0, 100% calc(100% - 20px), 50% 100%, 0 calc(100% - 20px), 0 0)
+
+			i,
+			svg,
+			img
+				position: relative
+				left: calc( 50% - 7.5px )
+				transform: translateX(-50%)
+
+				@include respond-below(c480)
+					left: 0
+					top: calc( 50% - 7.5px )
+					transform: translateX(0) translateY(-50%)
+
+		.title
+			font-size: 20px
+			line-height: 1.3
+
+			@include respond-below(lg)
+				font-size: 18px
+
+			@include respond-below(md)
+				font-size: 20px
+
+		.subtitle
+			font-size: 15px
+			line-height: 1.4
+			margin-top: 8px
+
+		&::before
+			background-color: $color-primary
+
+		&:hover
+			.icon
+				background-color: $color-white
+				color: $color-primary
+
+			.title,
+			.subtitle
+				color: $color-white
+
+	&.design-four
+		padding: 30px 40px
+		background-color: $color-white
+
+		@include respond-below(c480)
+			padding: 30px
+
+		.icon
+			color: $color-primary
+
+		.title
+			font-size: 22px
+			margin-bottom: 15px
+
+			@include respond-below(c480)
+				font-size: 20px
+
+		.subtitle
+			font-size: 14px
+			line-height: 1.55
+
+		.box-url-icon
+			width: 55px
+			height: 55px
+			background-color: $color-primary
+			color: $color-white
+			border: none
+			font-size: 20px
+			position: absolute
+			right: 30px
+			top: 0
+			transform: translateY(-50%)
+			margin: 0
+
+			@include respond-below(c480)
+				right: 15px
+
+		&:hover
+			background-color: $color-primary
+
+			.title,
+			.subtitle,
+			.icon
+				color: $color-white
+
+			.box-url-icon
+				background-color: $color-secondary
+
+	&.design-five
+		background-color: $color-white
+		padding: 35px 40px
+		border: 1px solid $color-border
+
+		@include respond-below(xl)
+			padding: 35px 30px
+
+		.icon
+			width: 80px
+			height: 80px
+			font-size: 48px
+			color: $color-primary
+
+			&::after
+				content: ""
+				position: absolute
+				left: 0
+				bottom: 0
+				width: 100%
+				height: 50%
+				border-radius: 10rem 10rem 0 0
+				background-color: rgba(249, 77, 28, 0.1)
+				z-index: -1
+				transform: translate(-10%) rotate(-150deg)
+
+		.title
+			font-size: 22px
+			margin-bottom: 12px
+
+			@include respond-below(xl)
+				font-size: 20px
+
+		.subtitle
+			font-size: 14px
+			line-height: 1.7
+
+		&:hover
+			background-color: $color-primary
+			border-color: $color-border
+
+			.icon,
+			.title,
+			.subtitle
+				color: $color-white
+
+			.icon::after
+				background-color: rgba(255, 255, 255, 0.15)

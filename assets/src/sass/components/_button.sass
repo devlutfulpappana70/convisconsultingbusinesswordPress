@@ -1,0 +1,150 @@
+/** ===== Button ===== **/
+.convis-button
+	position: relative
+	z-index: 1
+	+ffsw( $font-primary, 16px , 700 )
+	line-height: 1.25
+	text-transform: capitalize
+	text-decoration: none
+	border: none
+	border-radius: 0
+	color: $color-white
+	background-color: $color-primary
+	padding: 20px 35px
+	transition: 0.3s
+	display: inline-flex
+	align-items: center
+	justify-content: center
+	cursor: pointer
+	--icon-spacing: 10px
+
+	@include respond-below(md)
+		padding: 15px 30px
+		font-size: 15px
+
+	.button-text
+		transition: 0.3s
+		color: $color-white
+
+	.button-icon
+		position: relative
+		font-size: 15px
+		color: $color-white
+		transition: 0.3s
+		display: flex
+		align-items: center
+		justify-content: center
+
+	&.icon-left
+		flex-direction: row-reverse
+
+		.button-icon
+			margin-right: var(--icon-spacing)
+
+	&.icon-right
+		.button-icon
+			margin-left: var(--icon-spacing)
+
+	&.icon-top
+		flex-direction: column-reverse
+
+		.button-icon
+			margin-bottom: var(--icon-spacing)
+
+	.fas
+		+ffw( "Font Awesome 5 Pro", 400 )
+		vertical-align: middle
+
+	&::before,
+	&::after
+		content: ""
+		position: absolute
+		left: 0
+		right: 0
+		top: 0
+		bottom: 0
+		width: 0
+		z-index: -1
+		background-color: $color-secondary
+		transition: linear 0.2s
+
+	&::after
+		left: auto
+		right: 0
+
+	&:hover
+		&,
+		.button-text,
+		.button-icon
+			color: $color-white
+
+	&.hover-normal
+		&::before
+			width: 100%
+			height: 100%
+			visibility: visible
+			opacity: 0
+
+		&:hover
+			&::before
+				opacity: 1
+				visibility: visible
+
+	&.hover-left
+		&:hover
+			&::before
+				width: 100%
+
+	&.hover-right
+		&:hover
+			&::after
+				width: 100%
+
+	&.hover-left-right
+		&:hover
+			&::before,
+			&::after
+				width: 55%
+
+	&.hover-top
+		&::before
+			width: 100%
+			height: 0
+
+		&:hover
+			&::before
+				height: 100%
+
+	&.hover-bottom
+		&::after
+			width: 100%
+			height: 0
+			top: auto
+			bottom: 0
+
+		&:hover
+			&::after
+				height: 100%
+
+	&.hover-top-bottom
+		&::before
+			width: 100%
+			height: 0
+
+		&::after
+			width: 100%
+			height: 0
+			top: auto
+			bottom: 0
+
+		&:hover
+			&::before,
+			&::after
+				height: 100%
+
+	&.bg-secondary
+		background-color: $color-secondary
+
+		&::after,
+		&::before
+			background-color: $color-primary

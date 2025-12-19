@@ -1,0 +1,21 @@
+/** ===== Custom Shape ===== **/
+.convis-custom-shape
+	width: 320px
+	height: 320px
+	background-color: $color-primary
+	transition: 0.3s
+
+	&.shape-circle
+		border-radius: 50%
+
+	&.shape-triangle
+		clip-path: polygon(0 0, 0% 100%, 100% 100%)
+
+	&.shape-left
+		margin-right: auto
+
+	&.shape-center
+		margin: auto
+
+	&.shape-right
+		margin-left: auto

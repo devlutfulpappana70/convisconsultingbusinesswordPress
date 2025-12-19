@@ -1,0 +1,241 @@
+/** ===== Entry Post Details ===== **/
+.entry-post-details
+	.entry-media
+		margin-bottom: 50px
+
+	.entry-content
+		.post-password-form
+			label
+				width: 100%
+				margin: 0
+
+			p
+				position: relative
+
+				&:last-child
+					margin-bottom: 0
+
+			input
+				margin-top: 10px
+				border: none
+				background-color: $color-light
+
+				&[type="submit"]
+					position: absolute
+					width: auto
+					bottom: 0
+					right: 0
+					padding: 0 45px
+					color: $color-white
+					background-color: $color-primary
+
+					&:hover
+						color: $color-white
+						background-color: $color-secondary
+
+				&[type="password"]
+					padding-right: 140px
+
+		.wp-block-archives-list,
+		.wp-block-latest-comments,
+		.wp-block-latest-posts,
+		.wp-block-rss,
+		.wp-block-categories-list,
+		.wp-block-page-list
+			padding: 0
+
+			&,
+			li
+				list-style: none
+
+		.wp-block-search__button
+			background-color: $color-primary
+			color: $color-white
+			border: none
+
+	.entry-tags-share
+		margin-top: 60px
+		display: grid
+		grid-template-columns: 2fr 1fr
+		grid-gap: 20px
+
+		@include respond-below(md)
+			grid-template-columns: 1fr
+
+		.post-tags-wrap
+			display: flex
+			flex-wrap: wrap
+			align-items: flex-start
+			margin: -10px 0 0 -10px
+
+			a
+				+fsw(16px, 600)
+				text-transform: capitalize
+				line-height: 1
+				padding: 12px 20px
+				margin: 10px 0 0 10px
+				transition: 0.3s
+				color: $color-white
+				background-color: $color-primary
+
+				@include respond-below(c480)
+					font-size: 15px
+					padding: 12px 15px
+
+				&:hover
+					background-color: $color-secondary
+					color: $color-white
+
+		.post-share-wrap
+			display: flex
+			align-items: flex-start
+			justify-content: flex-end
+			margin: -10px 0 0 -10px
+
+			@include respond-below(md)
+				justify-content: flex-start
+
+			a
+				width: 40px
+				height: 40px
+				display: flex
+				align-items: center
+				justify-content: center
+				font-size: 15px
+				color: $color-white
+				background-color: $color-primary
+				border-radius: 50%
+				transition: 0.3s
+				margin: 10px 0 0 10px
+
+				&:hover
+					color: $color-white
+					background-color: $color-secondary
+
+		& > div:first-child
+			justify-content: flex-start
+
+	.entry-author-info
+		position: relative
+		background-color: $color-light
+		padding: 40px 50px
+		display: flex
+		align-items: center
+		margin-top: 80px
+
+		@include respond-below(lg)
+			padding: 40px
+
+		@include respond-below(c480)
+			padding: 40px 30px
+
+		@include respond-below(md)
+			flex-direction: column
+			align-items: flex-start
+
+		.author-avatar
+			flex: 0 0 160px
+			margin-right: 50px
+
+			@include respond-below(md)
+				margin-right: 0
+				margin-bottom: 40px
+
+			img
+				border-radius: 50%
+
+		.name
+			font-size: 22px
+			margin: 0 0 20px
+
+		p
+			margin: 0
+
+		.user-links
+			display: flex
+			align-items: center
+			list-style: none
+			margin: 0
+			padding: 0
+			margin-top: 20px
+
+			li
+				margin: 0 25px 0 0
+
+			a
+				font-size: 16px
+				color: $color-body
+
+				&:hover
+					color: $color-primary
+
+	.entry-post-navigation
+		margin-top: 50px
+		display: flex
+		justify-content: space-between
+		align-items: center
+		flex-wrap: wrap
+
+		.next-post,
+		.prev-post
+			max-width: 40%
+			flex: 0 0 40%
+			margin-top: 30px
+			line-height: 1
+			display: flex
+			align-items: center
+			gap: 30px
+
+			@include respond-below(xl)
+				max-width: 45%
+				flex: 0 0 45%
+				gap: 25px
+
+			@include respond-below(md)
+				max-width: 100%
+				flex: 0 0 100%
+
+		.next-post
+			flex-direction: row-reverse
+			text-align: right
+			margin-left: auto
+
+		.post-thumbnail
+			flex: 0 0 100px
+
+			@include respond-below(xl)
+				flex: 0 0 80px
+
+		.post-title
+			+ffsw( $font-secondary, 18px, 700 )
+			color: $color-headline
+			line-height: 1.5
+			margin: 0
+			word-break: break-word
+
+			@include respond-below(xl)
+				font-size: 16px
+
+			a
+				display: block
+
+				&:hover
+					color: $color-primary
+
+		.read-more
+			+fsw(16px, 700)
+			color: $color-body
+			text-transform: capitalize
+			margin-top: 15px
+
+			@include respond-below(xl)
+				font-size: 15px
+
+			i
+				font-size: 15px
+				margin-left: 10px
+				position: relative
+				top: 1px
+
+			&:hover
+				color: $color-primary

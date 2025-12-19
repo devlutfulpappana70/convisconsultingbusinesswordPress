@@ -1,0 +1,41 @@
+/** ===== Check List ===== **/
+.convis-check-list
+	margin: 0
+	padding: 0
+	list-style: none
+	line-height: 1
+	--icon-space: 10px
+
+	li
+		margin: 0
+		padding: 0
+		display: flex
+		align-items: center
+
+		&:not(:last-child)
+			margin-bottom: 15px
+
+		.list-icon
+			+flex-center
+			flex: 0 0 auto
+			color: $color-primary
+			font-size: 20px
+
+			.fas
+				+ffw( "Font Awesome 5 Pro", 400 )
+
+		.list-text
+			color: $color-headline
+			+ffsw( $font-primary, 16px, 600 )
+			line-height: 1.4
+
+	&.icon-left
+		.list-icon
+			margin-right: var(--icon-space)
+
+	&.icon-right
+		li
+			flex-direction: row-reverse
+
+		.list-icon
+			margin-left: var(--icon-space)

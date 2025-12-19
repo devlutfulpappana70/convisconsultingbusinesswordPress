@@ -1,0 +1,56 @@
+/** ===== Image Gallery ===== **/
+.convis-image-gallery
+	+grid(5, 30px, 30px)
+
+	@include respond-below(lg)
+		grid-template-columns: repeat(3, 1fr)
+
+	@include respond-below(md)
+		grid-template-columns: repeat(2, 1fr)
+
+	.gallery-image
+		position: relative
+		transition: 0.3s
+
+		&:hover
+			.hover-content
+				opacity: 1
+				visibility: visible
+
+				.hover-icon,
+				.gallery-title
+					transform: translateY(0)
+
+	.hover-content
+		position: absolute
+		left: 0
+		top: 0
+		width: 100%
+		height: 100%
+		display: flex
+		flex-direction: column
+		align-items: center
+		justify-content: center
+		z-index: 2
+		text-align: center
+		line-height: 1
+		background-color: rgba(249, 77, 28, 0.75)
+		transition: 0.3s
+		opacity: 0
+
+		.hover-icon
+			font-size: 20px
+			color: $color-white
+
+			.fas
+				+ffw( "Font Awesome 5 Pro", 400 )
+
+		.gallery-title
+			+fsw(20px, 600)
+			color: $color-white
+			margin: 15px 0 0
+
+		.gallery-title,
+		.hover-icon
+			transform: translateY(10px)
+			transition: 0.3s

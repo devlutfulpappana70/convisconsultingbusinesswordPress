@@ -1,0 +1,93 @@
+/** ===== History Timeline ===== **/
+.convis-history-timeline
+    +grid(4, 40px, 40px)
+    position: relative
+    z-index: 1
+    --year-size: 80px
+
+    @include respond-below(xl)
+        grid-template-columns: repeat(3, 1fr)
+
+    @include respond-below(lg)
+        grid-template-columns: repeat(2, 1fr)
+
+    @include respond-below(md)
+        grid-template-columns: repeat(1, 1fr)
+
+    .convis-carousel-active
+        --grid-gap: 40px
+
+    .history-timeline-line
+        width: calc( 100% + 110px )
+        height: 1px
+        background-color: $color-border
+        position: absolute
+        left: 50%
+        top: calc( var(--year-size) / 2 )
+        transform: translate(-50%, -50%)
+        z-index: -1
+
+    .convis-history-box
+        position: relative
+        z-index: 1
+
+        &,
+        .timeline-year,
+        .timeline-content,
+        .timeline-content::before,
+        .title,
+        .description
+            transition: 0.3s
+
+        .timeline-year
+            position: relative
+            +flex-center
+            width: var(--year-size)
+            height: var(--year-size)
+            border-radius: 50%
+            color: $color-white
+            background-color: $color-primary
+            +fsw(18px, 700)
+            line-height: 1
+            margin-bottom: 40px
+
+        .timeline-content
+            position: relative
+            padding: 30px 35px
+            background-color: $color-dark
+            z-index: 1
+
+            &::before
+                content: ""
+                position: absolute
+                left: 20px
+                top: 0
+                width: 30px
+                height: 20px
+                transform: translateY(-100%)
+                background-color: $color-dark
+                clip-path: polygon(0 0, 0% 100%, 100% 100%)
+
+        .title
+            font-size: 18px
+            color: $color-white
+            margin-bottom: 15px
+
+        .description
+            font-size: 16px
+            font-weight: 400
+            color: rgba(255, 255, 255, 0.65)
+            margin: 0
+
+        &:hover
+            .timeline-year
+                background-color: $color-secondary
+
+            .timeline-content
+                &,
+                &::before
+                    background-color: $color-secondary
+
+            .title,
+            .description
+                color: $color-white
